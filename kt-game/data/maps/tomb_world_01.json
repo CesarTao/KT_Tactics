@@ -1,0 +1,38 @@
+{
+  "id": "tomb_world_01",
+  "name": "墓穴世界验证场 · 双廊交汇",
+  "short_label": "双廊交汇",
+  "deploy_hint": "降落区：南/北两侧长边，纵深 4″ · 模块试装",
+  "source": "原创单层灰盒 · 双廊交汇",
+  "graybox": true,
+  "module_visuals": true,
+  "width": 27.68,
+  "height": 23.86,
+  "drop_zone_a": [0.0, 19.86, 27.68, 4.0],
+  "drop_zone_b": [0.0, 0.0, 27.68, 4.0],
+  "spawn_a": [[2.4, 21.86], [6.8, 21.86], [11.6, 21.86], [16.08, 21.86], [20.88, 21.86], [25.28, 21.86]],
+  "spawn_b": [[25.28, 2.0], [20.88, 2.0], [16.08, 2.0], [11.6, 2.0], [6.8, 2.0], [2.4, 2.0]],
+  "teleport_pads": [
+    {"id": "south_pad", "pair": "north_pad", "pos": [3.4, 16.7], "radius": 1.6},
+    {"id": "north_pad", "pair": "south_pad", "pos": [24.28, 7.16], "radius": 1.6}
+  ],
+  "objectives": [
+    {"id": "obj_1", "name": "西侧标识", "pos": [6.13, 15.71]},
+    {"id": "obj_2", "name": "中央标识", "pos": [13.84, 11.93]},
+    {"id": "obj_3", "name": "东侧标识", "pos": [21.55, 8.15]}
+  ],
+  "terrains": [
+    {"id": "west_wall", "name": "西部横墙", "kind": "heavy_wall", "rect": [5.0, 11.48, 3.4, 0.9], "elevation": 2.55},
+    {"id": "west_hatch", "name": "舱门（关闭）", "kind": "heavy_wall", "rect": [8.4, 11.48, 2.2, 0.9], "elevation": 2.55, "graybox_detail": "hatch", "passage": {"kind": "hatch", "wall_ids": ["west_wall", "west_jamb"], "axis": 1}},
+    {"id": "west_jamb", "name": "西侧门墙", "kind": "heavy_wall", "rect": [10.6, 11.48, 1.85, 0.9], "elevation": 2.55},
+    {"id": "east_jamb", "name": "东侧短墙", "kind": "heavy_wall", "rect": [15.23, 11.48, 1.85, 0.9], "elevation": 2.55},
+    {"id": "east_breach", "name": "破拆墙体（完整）", "kind": "heavy_wall", "rect": [17.08, 11.48, 2.2, 0.9], "elevation": 2.55, "graybox_detail": "breach", "passage": {"kind": "breach", "wall_ids": ["east_jamb", "east_wall"], "axis": 1}},
+    {"id": "east_wall", "name": "东部横墙", "kind": "heavy_wall", "rect": [19.28, 11.48, 3.4, 0.9], "elevation": 2.55},
+    {"id": "north_arm", "name": "北室长墙", "kind": "heavy_wall", "rect": [15.75, 4.85, 5.7, 0.85], "elevation": 2.55},
+    {"id": "north_return", "name": "北室转角墙", "kind": "heavy_wall", "rect": [15.75, 5.7, 0.85, 2.75], "elevation": 2.55},
+    {"id": "south_arm", "name": "南室长墙", "kind": "heavy_wall", "rect": [6.23, 18.16, 5.7, 0.85], "elevation": 2.55},
+    {"id": "south_return", "name": "南室转角墙", "kind": "heavy_wall", "rect": [11.08, 15.41, 0.85, 2.75], "elevation": 2.55},
+    {"id": "north_stub", "name": "西北短墙", "kind": "heavy_wall", "rect": [6.3, 7.9, 1.8, 0.85], "elevation": 2.55},
+    {"id": "south_stub", "name": "东南短墙", "kind": "heavy_wall", "rect": [19.58, 15.11, 1.8, 0.85], "elevation": 2.55}
+  ]
+}

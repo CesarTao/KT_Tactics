@@ -1,0 +1,35 @@
+# Runtime, user data and local configuration
+/.local/
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.keystore
+*.jks
+*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+
+# Godot output and local source packs. Keep .import and .gd.uid files.
+.godot/
+*.translation
+/export_credentials.cfg
+/kt-game/export_credentials.cfg
+/kt-game/build/
+/kt-game/exports/
+/kt-game/external-assets/
+/kt-game/docs/ui_assets/
+*.pck
+*.exe
+*.dll
+*.zip
+*.7z
+*.rar
+*.pdf

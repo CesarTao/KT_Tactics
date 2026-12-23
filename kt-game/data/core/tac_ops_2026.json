@@ -1,0 +1,125 @@
+{
+  "source": "官中修订版 v12.1 第 119–121 页",
+  "tac_ops": [
+    {
+      "id": "26_spoils",
+      "card": "res://assets/tac_ops/2026/spoils.png",
+      "name": "战利品",
+      "archetype": "搜索与摧毁",
+      "implemented": true,
+      "reveal": "首次放置标记",
+      "rule": "敌方失能时在其控制范围放置标记，全场至多六枚。夺取战利品消耗 1AP，移除控制范围内的一枚。",
+      "scoring": "每夺取一枚得 1VP，每转折点最多 2VP。"
+    },
+    {
+      "id": "26_scan",
+      "card": "res://assets/tac_ops/2026/scan.png",
+      "name": "扫描敌阵",
+      "archetype": "侦察",
+      "implemented": true,
+      "reveal": "首次扫描",
+      "rule": "1AP，在控制范围内放置扫描标记，记录 4″ 内敌方未修正 APL 总和。距己方其他扫描标记超过 6″，每转折点最多两次。",
+      "scoring": "转折点末可移除己方控制的标记。合计 6 点得 1VP，8 点得 2VP。"
+    },
+    {
+      "id": "26_seekers",
+      "card": "res://assets/tac_ops/2026/seekers.png",
+      "name": "追踪者",
+      "archetype": "安全保护",
+      "implemented": true,
+      "reveal": "首次使用战略计划",
+      "rule": "TP2 起每轮提名三名友方，对手从中选择两名追踪者。仅剩一至两人时自动指定。",
+      "scoring": "轮末每名未陷入敌控的追踪者争夺不同目标各得 1VP。"
+    },
+    {
+      "id": "26_sabotage",
+      "card": "res://assets/tac_ops/2026/sabotage.png",
+      "name": "破坏",
+      "archetype": "渗透",
+      "implemented": true,
+      "reveal": "首次破坏",
+      "rule": "1AP，在控制范围内、完全位于敌方区域且距重型地形 1″ 内放置标记。同一地形或近距离同一房间不可重复，每轮最多两次。",
+      "scoring": "轮末敌控标记禁用，己方重新控制后恢复。每枚有效标记得 1VP。"
+    },
+    {
+      "id": "26_blood",
+      "card": "res://assets/tac_ops/2026/blood.png",
+      "name": "血之仪式",
+      "archetype": "搜索与摧毁",
+      "implemented": true,
+      "reveal": "首次使用战略计划",
+      "rule": "TP2 放置三枚相隔超过 4″ 的仪式标记。敌人失能时选其 3″ 内一枚未染血标记染血。争夺染血标记时可花 1AP 受膏。",
+      "scoring": "战斗结束每枚染血标记得 1VP，受膏再得 1VP。"
+    },
+    {
+      "id": "26_flares",
+      "card": "res://assets/tac_ops/2026/flares.png",
+      "name": "信号弹",
+      "archetype": "侦察",
+      "implemented": true,
+      "reveal": "首次使用战略计划",
+      "rule": "TP2 起每轮放置两枚信号弹，完全在敌方区域，距中线及战场边缘超过 2″，彼此超过 3″。争夺者花 1AP 发射，每枚限一次。",
+      "scoring": "每次发射得 1VP，每轮最多 2VP。"
+    },
+    {
+      "id": "26_line",
+      "card": "res://assets/tac_ops/2026/line.png",
+      "name": "巩固防线",
+      "archetype": "安全保护",
+      "implemented": true,
+      "reveal": "TP2 战略计划",
+      "rule": "检查己方区域和中线两侧 1″ 内特工的 APL。",
+      "scoring": "TP2 起轮末，无敌人完全位于己方区域得 1VP。中线附近己方 APL 较高再得 1VP。"
+    },
+    {
+      "id": "26_devices",
+      "card": "res://assets/tac_ops/2026/devices.png",
+      "name": "安放装置",
+      "archetype": "渗透",
+      "implemented": true,
+      "reveal": "首次安放装置",
+      "rule": "1AP，在控制范围内安放装置，场上最多两枚。有装置被携带时不能安放。敌人可拾取摧毁。",
+      "scoring": "轮末每枚位于争夺目标的敌人 4″ 内的装置得 1VP。同一敌人只能匹配一次。"
+    },
+    {
+      "id": "26_eliminate",
+      "card": "res://assets/tac_ops/2026/eliminate.png",
+      "name": "定点清除",
+      "archetype": "搜索与摧毁",
+      "implemented": true,
+      "reveal": "首次使用战略计划",
+      "rule": "TP2 起每轮提名三名敌方特工，对手从中选两名目标。仅剩一至两人时自动指定。",
+      "scoring": "本轮友方每击倒一名指定目标得 1VP。"
+    },
+    {
+      "id": "26_scouts",
+      "card": "res://assets/tac_ops/2026/scouts.png",
+      "name": "前出侦察",
+      "archetype": "侦察",
+      "implemented": true,
+      "reveal": "首次使用战略计划",
+      "rule": "TP2 起每轮提名三名友方，对手从中选择两名侦察兵。仅剩一至两人时自动指定。",
+      "scoring": "轮末相隔超过 6″ 且都未陷入敌控并完全进入敌区得 1VP。满足间距且未陷入敌控的每名侦察兵在敌降落区 4″ 内另得 1VP，每轮最多 2VP。"
+    },
+    {
+      "id": "26_ritual",
+      "card": "res://assets/tac_ops/2026/ritual.png",
+      "name": "仪式",
+      "archetype": "安全保护",
+      "implemented": true,
+      "reveal": "TP2 战略计划",
+      "rule": "在敌方区域完全放入标记，距离战场边缘超过 5″。判断己方控制时忽略陷入敌控的友军。",
+      "scoring": "TP2 起轮末控制标记得 1VP。若同时没有敌人争夺，再得 1VP。"
+    },
+    {
+      "id": "26_intercept",
+      "card": "res://assets/tac_ops/2026/intercept.png",
+      "name": "拦截敌方计划",
+      "archetype": "渗透",
+      "implemented": true,
+      "reveal": "首次拦截",
+      "rule": "1AP，选择 3″ 内有效敌方目标，取得计划标记。携带标记时不可执行，同一目标每轮限一次，每轮最多两次。",
+      "scoring": "轮末移除所有己方计划标记（含携带），每控制一枚得 1VP。"
+    }
+  ]
+}

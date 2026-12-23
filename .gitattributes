@@ -1,0 +1,15 @@
+* text=auto
+*.cmd text eol=crlf
+*.gd text eol=lf
+*.uid text eol=lf
+*.py text eol=lf
+*.tscn text eol=lf
+*.godot text eol=lf
+*.import text eol=lf
+*.obj -text
+*.res binary
+*.ttf binary
+*.jpg binary
+*.png binary
+*.jpg binary
+*.ogg binary

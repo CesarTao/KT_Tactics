@@ -1,0 +1,556 @@
+{
+  "source": "TTS mods 3336372255 (KT3 operatives) and 3791288492 (Celestian Insidiant) — geometry & diffuse only; no text/rules taken",
+  "minis": {
+    "aod_captain": {
+      "mesh": "res://assets/minis/aod_captain/mini.obj",
+      "diffuse": "res://assets/minis/aod_captain/diffuse.jpg",
+      "base_mm": 40,
+      "child_rot_y": 136.0167,
+      "child_pos_y": 0.1274,
+      "child_scale": 1.0
+    },
+    "aod_grenadier": {
+      "mesh": "res://assets/minis/aod_grenadier/mini.obj",
+      "diffuse": "res://assets/minis/aod_grenadier/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 29.6881,
+      "child_pos_y": 0.1166,
+      "child_scale": 1.0
+    },
+    "aod_sniper": {
+      "mesh": "res://assets/minis/aod_sniper/mini.obj",
+      "diffuse": "res://assets/minis/aod_sniper/diffuse.jpg",
+      "base_mm": 40,
+      "child_rot_y": 136.0167,
+      "child_pos_y": 0.1274,
+      "child_scale": 1.0
+    },
+    "aod_heavy_gunner": {
+      "mesh": "res://assets/minis/aod_heavy_gunner/mini.obj",
+      "diffuse": "res://assets/minis/aod_heavy_gunner/diffuse.jpg",
+      "base_mm": 40,
+      "child_rot_y": 136.0167,
+      "child_pos_y": 0.1274,
+      "child_scale": 1.0
+    },
+    "aod_gunner": {
+      "mesh": "res://assets/minis/aod_gunner/mini.obj",
+      "diffuse": "res://assets/minis/aod_gunner/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 330.0021,
+      "child_pos_y": 0.116,
+      "child_scale": 1.0
+    },
+    "aod_assault_warrior": {
+      "mesh": "res://assets/minis/aod_assault_warrior/mini.obj",
+      "diffuse": "res://assets/minis/aod_assault_warrior/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 299.9898,
+      "child_pos_y": 0.106,
+      "child_scale": 1.0
+    },
+    "aod_assault_sergeant": {
+      "mesh": "res://assets/minis/aod_assault_sergeant/mini.obj",
+      "diffuse": "res://assets/minis/aod_assault_sergeant/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 194.987,
+      "child_pos_y": 0.125,
+      "child_scale": 1.0
+    },
+    "aod_sergeant": {
+      "mesh": "res://assets/minis/aod_sergeant/mini.obj",
+      "diffuse": "res://assets/minis/aod_sergeant/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 29.9981,
+      "child_pos_y": 0.1089,
+      "child_scale": 1.0
+    },
+    "aod_warrior": {
+      "mesh": "res://assets/minis/aod_warrior/mini.obj",
+      "diffuse": "res://assets/minis/aod_warrior/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 164.9935,
+      "child_pos_y": 0.1115,
+      "child_scale": 1.0
+    },
+    "pm_champion": {
+      "mesh": "res://assets/minis/pm_champion/mini.obj",
+      "diffuse": "res://assets/minis/pm_champion/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 285.0057,
+      "child_pos_y": -0.0251,
+      "child_scale": 1.0
+    },
+    "pm_bombardier": {
+      "mesh": "res://assets/minis/pm_bombardier/mini.obj",
+      "diffuse": "res://assets/minis/pm_bombardier/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 179.9458,
+      "child_pos_y": -0.0295,
+      "child_scale": 1.0
+    },
+    "pm_fighter": {
+      "mesh": "res://assets/minis/pm_fighter/mini.obj",
+      "diffuse": "res://assets/minis/pm_fighter/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 0.0065,
+      "child_pos_y": -0.0282,
+      "child_scale": 1.0
+    },
+    "pm_heavy_gunner": {
+      "mesh": "res://assets/minis/pm_heavy_gunner/mini.obj",
+      "diffuse": "res://assets/minis/pm_heavy_gunner/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 149.9655,
+      "child_pos_y": -0.0399,
+      "child_scale": 1.0
+    },
+    "pm_icon_bearer": {
+      "mesh": "res://assets/minis/pm_icon_bearer/mini.obj",
+      "diffuse": "res://assets/minis/pm_icon_bearer/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 0.0007,
+      "child_pos_y": -0.0418,
+      "child_scale": 1.0
+    },
+    "pm_plaguecaster": {
+      "mesh": "res://assets/minis/pm_plaguecaster/mini.obj",
+      "diffuse": "res://assets/minis/pm_plaguecaster/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 314.9992,
+      "child_pos_y": -0.0153,
+      "child_scale": 1.0
+    },
+    "pm_warrior": {
+      "mesh": "res://assets/minis/pm_warrior/mini.obj",
+      "diffuse": "res://assets/minis/pm_warrior/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 0.0005,
+      "child_pos_y": -0.0233,
+      "child_scale": 1.0
+    },
+    "dw_sergeant": {
+      "mesh": "res://assets/minis/dw_sergeant/mini.obj",
+      "diffuse": "res://assets/minis/dw_sergeant/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 0,
+      "tts_guid": "cba488"
+    },
+    "dw_protector": {
+      "mesh": "res://assets/minis/dw_protector/mini.obj",
+      "diffuse": "res://assets/minis/dw_protector/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 45,
+      "tts_guid": "97d556"
+    },
+    "dw_blademaster": {
+      "mesh": "res://assets/minis/dw_blademaster/mini.obj",
+      "diffuse": "res://assets/minis/dw_blademaster/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 45,
+      "tts_guid": "8f31f3"
+    },
+    "dw_bombard": {
+      "mesh": "res://assets/minis/dw_bombard/mini.obj",
+      "diffuse": "res://assets/minis/dw_bombard/diffuse.jpg",
+      "base_mm": 40,
+      "child_rot_y": 45,
+      "tts_guid": "ea68a1"
+    },
+    "dw_breacher": {
+      "mesh": "res://assets/minis/dw_breacher/mini.obj",
+      "diffuse": "res://assets/minis/dw_breacher/diffuse.jpg",
+      "base_mm": 40,
+      "child_rot_y": 270,
+      "tts_guid": "34bf61"
+    },
+    "dw_crusher": {
+      "mesh": "res://assets/minis/dw_crusher/mini.obj",
+      "diffuse": "res://assets/minis/dw_crusher/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 180,
+      "tts_guid": "fb5b4e"
+    },
+    "dw_disruptor": {
+      "mesh": "res://assets/minis/dw_disruptor/mini.obj",
+      "diffuse": "res://assets/minis/dw_disruptor/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 315,
+      "tts_guid": "fcdd9e"
+    },
+    "dw_gunner": {
+      "mesh": "res://assets/minis/dw_gunner/mini.obj",
+      "diffuse": "res://assets/minis/dw_gunner/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 270,
+      "tts_guid": "53f70c"
+    },
+    "dw_headhunter": {
+      "mesh": "res://assets/minis/dw_headhunter/mini.obj",
+      "diffuse": "res://assets/minis/dw_headhunter/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 45,
+      "tts_guid": "fabe40"
+    },
+    "dw_hordeslayer": {
+      "mesh": "res://assets/minis/dw_hordeslayer/mini.obj",
+      "diffuse": "res://assets/minis/dw_hordeslayer/diffuse.jpg",
+      "base_mm": 40,
+      "child_rot_y": 45,
+      "tts_guid": "e6e5e3"
+    },
+    "dw_marksman": {
+      "mesh": "res://assets/minis/dw_marksman/mini.obj",
+      "diffuse": "res://assets/minis/dw_marksman/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 135,
+      "tts_guid": "ed09f8"
+    },
+    "kas_sergeant_bolt": {
+      "mesh": "res://assets/minis/kas_sergeant/mini.obj",
+      "diffuse": "res://assets/minis/kas_sergeant/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 180,
+      "tts_guid": "847c84"
+    },
+    "kas_sergeant_lasgun": {
+      "mesh": "res://assets/minis/kas_sergeant/mini.obj",
+      "diffuse": "res://assets/minis/kas_sergeant/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 180,
+      "tts_guid": "847c84"
+    },
+    "kas_sergeant_laspistol": {
+      "mesh": "res://assets/minis/kas_sergeant/mini.obj",
+      "diffuse": "res://assets/minis/kas_sergeant/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 180,
+      "tts_guid": "847c84"
+    },
+    "kas_sergeant_plasma": {
+      "mesh": "res://assets/minis/kas_sergeant/mini.obj",
+      "diffuse": "res://assets/minis/kas_sergeant/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 180,
+      "tts_guid": "847c84"
+    },
+    "kas_trooper": {
+      "mesh": "res://assets/minis/kas_trooper/mini.obj",
+      "diffuse": "res://assets/minis/kas_trooper/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 90,
+      "tts_guid": "499f14"
+    },
+    "kas_recon": {
+      "mesh": "res://assets/minis/kas_trooper/mini.obj",
+      "diffuse": "res://assets/minis/kas_trooper/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 90,
+      "tts_guid": "e5ab1d"
+    },
+    "kas_vox": {
+      "mesh": "res://assets/minis/kas_vox/mini.obj",
+      "diffuse": "res://assets/minis/kas_vox/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 180,
+      "tts_guid": "83376c"
+    },
+    "kas_gunner_flamer": {
+      "mesh": "res://assets/minis/kas_gunner_flamer/mini.obj",
+      "diffuse": "res://assets/minis/kas_gunner_flamer/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": -90,
+      "tts_guid": "2b1f99"
+    },
+    "kas_gunner_grenade": {
+      "mesh": "res://assets/minis/kas_gunner_grenade/mini.obj",
+      "diffuse": "res://assets/minis/kas_gunner_grenade/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 90,
+      "tts_guid": "b6801d"
+    },
+    "kas_gunner_volley": {
+      "mesh": "res://assets/minis/kas_gunner_volley/mini.obj",
+      "diffuse": "res://assets/minis/kas_gunner_volley/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 0,
+      "tts_guid": "544a50"
+    },
+    "kas_gunner_melta": {
+      "mesh": "res://assets/minis/kas_gunner_melta/mini.obj",
+      "diffuse": "res://assets/minis/kas_gunner_melta/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 180,
+      "tts_guid": "34f2b6"
+    },
+    "kas_gunner_plasma": {
+      "mesh": "res://assets/minis/kas_gunner_plasma/mini.obj",
+      "diffuse": "res://assets/minis/kas_gunner_plasma/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": -90,
+      "tts_guid": "0402a5"
+    },
+    "kas_medic": {
+      "mesh": "res://assets/minis/kas_medic/mini.obj",
+      "diffuse": "res://assets/minis/kas_medic/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": 180,
+      "tts_guid": "291fb9"
+    },
+    "kas_demo": {
+      "mesh": "res://assets/minis/kas_demo/mini.obj",
+      "diffuse": "res://assets/minis/kas_demo/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": -90,
+      "tts_guid": "acb4a6"
+    },
+    "kas_sharpshooter": {
+      "mesh": "res://assets/minis/kas_sharpshooter/mini.obj",
+      "diffuse": "res://assets/minis/kas_sharpshooter/diffuse.jpg",
+      "base_mm": 28,
+      "child_rot_y": -90,
+      "tts_guid": "e97a78"
+    },
+    "hoa_archsybarite_blaster": {
+      "mesh": "res://assets/minis/hoa_archsybarite/mini.obj",
+      "diffuse": "res://assets/minis/hoa_archsybarite/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 90,
+      "tts_guid": "9cead9"
+    },
+    "hoa_archsybarite_venom": {
+      "mesh": "res://assets/minis/hoa_archsybarite/mini.obj",
+      "diffuse": "res://assets/minis/hoa_archsybarite/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 90,
+      "tts_guid": "288650"
+    },
+    "hoa_archsybarite_whip": {
+      "mesh": "res://assets/minis/hoa_archsybarite/mini.obj",
+      "diffuse": "res://assets/minis/hoa_archsybarite/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 90,
+      "tts_guid": "0ab576"
+    },
+    "hoa_archsybarite_power": {
+      "mesh": "res://assets/minis/hoa_archsybarite/mini.obj",
+      "diffuse": "res://assets/minis/hoa_archsybarite/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 90,
+      "tts_guid": "1907f1"
+    },
+    "hoa_archsybarite_rifle": {
+      "mesh": "res://assets/minis/hoa_archsybarite/mini.obj",
+      "diffuse": "res://assets/minis/hoa_archsybarite/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 90,
+      "tts_guid": "0ab576"
+    },
+    "hoa_gunner_blaster": {
+      "mesh": "res://assets/minis/hoa_gunner/mini.obj",
+      "diffuse": "res://assets/minis/hoa_gunner/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 90,
+      "tts_guid": "72038a"
+    },
+    "hoa_gunner_shredder": {
+      "mesh": "res://assets/minis/hoa_gunner/mini.obj",
+      "diffuse": "res://assets/minis/hoa_gunner/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 90,
+      "tts_guid": "7d2956"
+    },
+    "hoa_agent": {
+      "mesh": "res://assets/minis/hoa_agent/mini.obj",
+      "diffuse": "res://assets/minis/hoa_agent/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": -90,
+      "tts_guid": "56e1ac"
+    },
+    "hoa_duellist": {
+      "mesh": "res://assets/minis/hoa_duellist/mini.obj",
+      "diffuse": "res://assets/minis/hoa_duellist/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": -90,
+      "tts_guid": "82fd57"
+    },
+    "hoa_disciple": {
+      "mesh": "res://assets/minis/hoa_disciple/mini.obj",
+      "diffuse": "res://assets/minis/hoa_disciple/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 90,
+      "tts_guid": "c58f03"
+    },
+    "hoa_elixicant": {
+      "mesh": "res://assets/minis/hoa_elixicant/mini.obj",
+      "diffuse": "res://assets/minis/hoa_elixicant/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 0,
+      "tts_guid": "c54877"
+    },
+    "hoa_flayer": {
+      "mesh": "res://assets/minis/hoa_flayer/mini.obj",
+      "diffuse": "res://assets/minis/hoa_flayer/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 180,
+      "tts_guid": "7c1cf7"
+    },
+    "hoa_heavy_lance": {
+      "mesh": "res://assets/minis/hoa_heavy_lance/mini.obj",
+      "diffuse": "res://assets/minis/hoa_heavy_lance/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 180,
+      "tts_guid": "612b00"
+    },
+    "hoa_heavy_cannon": {
+      "mesh": "res://assets/minis/hoa_heavy_cannon/mini.obj",
+      "diffuse": "res://assets/minis/hoa_heavy_cannon/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": 90,
+      "tts_guid": "64fbbe"
+    },
+    "hoa_skysplinter": {
+      "mesh": "res://assets/minis/hoa_skysplinter/mini.obj",
+      "diffuse": "res://assets/minis/hoa_skysplinter/diffuse.jpg",
+      "base_mm": 25,
+      "child_rot_y": -90,
+      "tts_guid": "d8e13a"
+    },
+    "ci_superior_crossbow": {
+      "mesh": "res://assets/minis/ci_superior/mini.obj",
+      "diffuse": "res://assets/minis/ci_superior/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 0,
+      "tts_guid": "688c1d"
+    },
+    "ci_superior_inferno": {
+      "mesh": "res://assets/minis/ci_superior/mini.obj",
+      "diffuse": "res://assets/minis/ci_superior/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 0,
+      "tts_guid": "ebb1ef"
+    },
+    "ci_abjuror": {
+      "mesh": "res://assets/minis/ci_abjuror/mini.obj",
+      "diffuse": "res://assets/minis/ci_abjuror/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 0,
+      "tts_guid": "4ddea8"
+    },
+    "ci_censor": {
+      "mesh": "res://assets/minis/ci_censor/mini.obj",
+      "diffuse": "res://assets/minis/ci_censor/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 0,
+      "tts_guid": "aba690"
+    },
+    "ci_cremator": {
+      "mesh": "res://assets/minis/ci_cremator/mini.obj",
+      "diffuse": "res://assets/minis/ci_cremator/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 45,
+      "tts_guid": "bfa8bd"
+    },
+    "ci_denuncia": {
+      "mesh": "res://assets/minis/ci_denuncia/mini.obj",
+      "diffuse": "res://assets/minis/ci_denuncia/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 45,
+      "tts_guid": "9a2c33"
+    },
+    "ci_mortisanctus": {
+      "mesh": "res://assets/minis/ci_mortisanctus/mini.obj",
+      "diffuse": "res://assets/minis/ci_mortisanctus/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 0,
+      "tts_guid": "a7dd2b"
+    },
+    "ci_reliquarius": {
+      "mesh": "res://assets/minis/ci_reliquarius/mini.obj",
+      "diffuse": "res://assets/minis/ci_reliquarius/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 0,
+      "tts_guid": "a39829"
+    },
+    "ci_warrior": {
+      "mesh": "res://assets/minis/ci_warrior/mini.obj",
+      "diffuse": "res://assets/minis/ci_warrior/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 45,
+      "tts_guid": "cba33f"
+    },
+    "ld_spectral": {
+      "mesh": "res://assets/minis/ld_spectral/mini.obj",
+      "diffuse": "res://assets/minis/ld_spectral/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 75,
+      "tts_guid": "9d9a41"
+    },
+    "ld_spectral2": {
+      "mesh": "res://assets/minis/ld_spectral2/mini.obj",
+      "diffuse": "res://assets/minis/ld_spectral2/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 30,
+      "tts_guid": "d4e3aa"
+    },
+    "ld_spectral3": {
+      "mesh": "res://assets/minis/ld_spectral3/mini.obj",
+      "diffuse": "res://assets/minis/ld_spectral3/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 30,
+      "tts_guid": "c6e482"
+    },
+    "ld_spectral4": {
+      "mesh": "res://assets/minis/ld_spectral4/mini.obj",
+      "diffuse": "res://assets/minis/ld_spectral4/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 360,
+      "tts_guid": "0f7303"
+    },
+    "ld_flamer": {
+      "mesh": "res://assets/minis/ld_flamer/mini.obj",
+      "diffuse": "res://assets/minis/ld_flamer/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 15,
+      "tts_guid": "d375a1"
+    },
+    "ld_ancient": {
+      "mesh": "res://assets/minis/ld_ancient/mini.obj",
+      "diffuse": "res://assets/minis/ld_ancient/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 300,
+      "tts_guid": "316c73",
+      "child_scale": 1.7291
+    },
+    "ld_plasma": {
+      "mesh": "res://assets/minis/ld_plasma/mini.obj",
+      "diffuse": "res://assets/minis/ld_plasma/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 75,
+      "tts_guid": "ae86bf"
+    },
+    "ld_melta": {
+      "mesh": "res://assets/minis/ld_melta/mini.obj",
+      "diffuse": "res://assets/minis/ld_melta/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 75,
+      "tts_guid": "d10ee1"
+    },
+    "ld_sword": {
+      "mesh": "res://assets/minis/ld_sergeant/mini.obj",
+      "diffuse": "res://assets/minis/ld_sergeant/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 345,
+      "tts_guid": "b950c8",
+      "child_scale": 1.2195
+    },
+    "ld_chain": {
+      "mesh": "res://assets/minis/ld_sergeant/mini.obj",
+      "diffuse": "res://assets/minis/ld_sergeant/diffuse.jpg",
+      "base_mm": 32,
+      "child_rot_y": 345,
+      "tts_guid": "b950c8",
+      "child_scale": 1.2195
+    }
+  }
+}

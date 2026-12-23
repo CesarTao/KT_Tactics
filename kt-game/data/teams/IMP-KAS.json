@@ -1,0 +1,1224 @@
+{
+  "team_id": "IMP-KAS",
+  "name": "卡舍津",
+  "name_en": "Kasrkin",
+  "subtitle": "帝国 · 卡迪亚特种部队",
+  "archetypes": [
+    "安全保护",
+    "搜索与摧毁"
+  ],
+  "composition_hint": "1 名军士 + 9 名特工。炮手与神射手合计限 4，士兵可重复。",
+  "roster_size": 10,
+  "required_leaders": 1,
+  "leader_label": "军士",
+  "repeatable_label": "士兵",
+  "roster_keyword_limit": {
+    "keyword": "炮手与神射手",
+    "label": "炮手与神射手",
+    "limit": 4,
+    "separate_roles": true
+  },
+  "canonical_roster": [
+    "kas_sergeant_plasma",
+    "kas_medic",
+    "kas_demo",
+    "kas_recon",
+    "kas_vox",
+    "kas_trooper",
+    "kas_sharpshooter",
+    "kas_gunner_grenade",
+    "kas_gunner_volley",
+    "kas_gunner_plasma"
+  ],
+  "operatives": [
+    {
+      "id": "kas_sergeant_bolt",
+      "name": "军士 · 爆矢手枪",
+      "role": "领袖",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 9,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "队长"
+      ],
+      "portrait": "res://assets/kasrkin/sergeant.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/sergeant.png",
+      "cards": [
+        "res://assets/kasrkin/sergeant_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_bolt",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "range": 8
+          },
+          "keywords": [
+            "范围 8″"
+          ],
+          "kas_rapid": true,
+          "kas_pistol": true
+        },
+        {
+          "id": "kas_power",
+          "name": "动力武器",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "rules": {
+            "lethal": 5
+          },
+          "keywords": [
+            "致命 5+"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_bolt",
+        "kas_power"
+      ],
+      "abilities": [
+        {
+          "name": "精锐领袖",
+          "text": "军士在场时，熟练技巧可多选一项。"
+        },
+        {
+          "name": "战术指挥",
+          "text": "0AP。为一名己方卡舍津特工选择一项目前不具备的熟练技巧，或重新布置己方扫荡标识。"
+        }
+      ],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_sergeant_lasgun",
+      "name": "军士 · 高能激光枪",
+      "role": "领袖",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 9,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "队长"
+      ],
+      "portrait": "res://assets/kasrkin/sergeant.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/sergeant.png",
+      "cards": [
+        "res://assets/kasrkin/sergeant_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_lasgun",
+          "name": "高能激光枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {},
+          "keywords": [],
+          "kas_hotshot": true,
+          "kas_rapid": true
+        },
+        {
+          "id": "kas_sg_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_lasgun",
+        "kas_sg_stock"
+      ],
+      "abilities": [
+        {
+          "name": "精锐领袖",
+          "text": "军士在场时，熟练技巧可多选一项。"
+        },
+        {
+          "name": "战术指挥",
+          "text": "0AP。为一名己方卡舍津特工选择一项目前不具备的熟练技巧，或重新布置己方扫荡标识。"
+        }
+      ],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_sergeant_laspistol",
+      "name": "军士 · 高能激光手枪",
+      "role": "领袖",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 9,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "队长"
+      ],
+      "portrait": "res://assets/kasrkin/sergeant.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/sergeant.png",
+      "cards": [
+        "res://assets/kasrkin/sergeant_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_laspistol",
+          "name": "高能激光手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "range": 8
+          },
+          "keywords": [
+            "范围 8″"
+          ],
+          "kas_hotshot": true,
+          "kas_rapid": true,
+          "kas_pistol": true
+        },
+        {
+          "id": "kas_power",
+          "name": "动力武器",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "rules": {
+            "lethal": 5
+          },
+          "keywords": [
+            "致命 5+"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_laspistol",
+        "kas_power"
+      ],
+      "abilities": [
+        {
+          "name": "精锐领袖",
+          "text": "军士在场时，熟练技巧可多选一项。"
+        },
+        {
+          "name": "战术指挥",
+          "text": "0AP。为一名己方卡舍津特工选择一项目前不具备的熟练技巧，或重新布置己方扫荡标识。"
+        }
+      ],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_sergeant_plasma",
+      "name": "军士 · 等离子手枪",
+      "role": "领袖",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 9,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "队长"
+      ],
+      "portrait": "res://assets/kasrkin/sergeant.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/sergeant.png",
+      "cards": [
+        "res://assets/kasrkin/sergeant_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_pp_standard",
+          "name": "等离子手枪（标准）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 5,
+          "rules": {
+            "range": 8,
+            "piercing": 1
+          },
+          "keywords": [
+            "范围 8″",
+            "穿刺 1"
+          ],
+          "kas_pistol": true
+        },
+        {
+          "id": "kas_pp_hot",
+          "name": "等离子手枪（过载）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "rules": {
+            "range": 8,
+            "hot": true,
+            "lethal": 5,
+            "piercing": 1
+          },
+          "keywords": [
+            "范围 8″",
+            "过热",
+            "致命 5+",
+            "穿刺 1"
+          ],
+          "kas_pistol": true
+        },
+        {
+          "id": "kas_chainsword",
+          "name": "链锯剑",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_pp_standard",
+        "kas_pp_hot",
+        "kas_chainsword"
+      ],
+      "abilities": [
+        {
+          "name": "精锐领袖",
+          "text": "军士在场时，熟练技巧可多选一项。"
+        },
+        {
+          "name": "战术指挥",
+          "text": "0AP。为一名己方卡舍津特工选择一项目前不具备的熟练技巧，或重新布置己方扫荡标识。"
+        }
+      ],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_medic",
+      "name": "战斗医疗兵",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "战斗医疗兵"
+      ],
+      "portrait": "res://assets/kasrkin/medic.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/medic.png",
+      "cards": [
+        "res://assets/kasrkin/medic_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_lasgun",
+          "name": "高能激光枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {},
+          "keywords": [],
+          "kas_hotshot": true,
+          "kas_rapid": true
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_lasgun",
+        "kas_stock"
+      ],
+      "abilities": [
+        {
+          "name": "医务兵！",
+          "text": "每转折点首个合格的致命伤害可替另一名友军保留 1 耐伤。"
+        },
+        {
+          "name": "医疗包",
+          "text": "0AP。恢复控制范围内一名合格的卡舍津友军 2D3 耐伤。"
+        }
+      ],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_demo",
+      "name": "爆破兵",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "爆破兵"
+      ],
+      "portrait": "res://assets/kasrkin/demo.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/demo.png",
+      "cards": [
+        "res://assets/kasrkin/demo_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_laspistol",
+          "name": "高能激光手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "range": 8
+          },
+          "keywords": [
+            "范围 8″"
+          ],
+          "kas_hotshot": true,
+          "kas_rapid": true,
+          "kas_pistol": true
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_laspistol",
+        "kas_stock"
+      ],
+      "abilities": [
+        {
+          "name": "热熔地雷",
+          "text": "可放置和重新拾取热熔地雷。放置后可免费冲刺，其他特工进入触发范围时受到 2D6+3 伤害。"
+        },
+        {
+          "name": "防爆内衬",
+          "text": "符合条件的爆炸或洪流攻击可重掷一枚防御骰，并免受以其他特工为目标的范围毁灭。"
+        }
+      ],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_gunner_flamer",
+      "name": "炮手 · 火焰喷射器",
+      "role": "炮手",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "炮手",
+        "炮手与神射手"
+      ],
+      "portrait": "res://assets/kasrkin/gunner.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/gunner.png",
+      "cards": [
+        "res://assets/kasrkin/gunner_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_flamer",
+          "name": "火焰喷射器",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 2,
+          "normal_dmg": 3,
+          "crit_dmg": 3,
+          "rules": {
+            "range": 8,
+            "saturate": true,
+            "torrent": 2
+          },
+          "keywords": [
+            "范围 8″",
+            "集中",
+            "洪流 2″"
+          ]
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_flamer",
+        "kas_stock"
+      ],
+      "abilities": [],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_gunner_grenade",
+      "name": "炮手 · 榴弹发射器",
+      "role": "炮手",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "炮手",
+        "炮手与神射手"
+      ],
+      "portrait": "res://assets/kasrkin/gunner.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/gunner.png",
+      "cards": [
+        "res://assets/kasrkin/gunner_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_gl_frag",
+          "name": "榴弹发射器（破片）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 4,
+          "rules": {
+            "blast": 2
+          },
+          "keywords": [
+            "爆炸 2″"
+          ]
+        },
+        {
+          "id": "kas_gl_krak",
+          "name": "榴弹发射器（穿甲）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "rules": {
+            "piercing": 1
+          },
+          "keywords": [
+            "穿刺 1"
+          ]
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_gl_frag",
+        "kas_gl_krak",
+        "kas_stock"
+      ],
+      "abilities": [],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_gunner_volley",
+      "name": "炮手 · 高能齐射枪",
+      "role": "炮手",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "炮手",
+        "炮手与神射手"
+      ],
+      "portrait": "res://assets/kasrkin/gunner.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/gunner.png",
+      "cards": [
+        "res://assets/kasrkin/gunner_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_volley_focus",
+          "name": "高能齐射枪（集中）",
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "piercing_crits": 1
+          },
+          "keywords": [
+            "关键穿刺 1"
+          ],
+          "kas_hotshot": true,
+          "kas_volley": true
+        },
+        {
+          "id": "kas_volley_sweep",
+          "name": "高能齐射枪（扫射）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "piercing_crits": 1,
+            "torrent": 1
+          },
+          "keywords": [
+            "关键穿刺 1",
+            "洪流 1″"
+          ],
+          "kas_hotshot": true,
+          "kas_volley": true
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_volley_focus",
+        "kas_volley_sweep",
+        "kas_stock"
+      ],
+      "abilities": [],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_gunner_melta",
+      "name": "炮手 · 热熔枪",
+      "role": "炮手",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "炮手",
+        "炮手与神射手"
+      ],
+      "portrait": "res://assets/kasrkin/gunner.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/gunner.png",
+      "cards": [
+        "res://assets/kasrkin/gunner_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_melta",
+          "name": "热熔枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 6,
+          "crit_dmg": 3,
+          "rules": {
+            "range": 6,
+            "devastating": 4,
+            "piercing": 2
+          },
+          "keywords": [
+            "范围 6″",
+            "毁灭 4",
+            "穿刺 2"
+          ]
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_melta",
+        "kas_stock"
+      ],
+      "abilities": [],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_gunner_plasma",
+      "name": "炮手 · 等离子枪",
+      "role": "炮手",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "炮手",
+        "炮手与神射手"
+      ],
+      "portrait": "res://assets/kasrkin/gunner.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/gunner.png",
+      "cards": [
+        "res://assets/kasrkin/gunner_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_plasma_standard",
+          "name": "等离子枪（标准）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "rules": {
+            "piercing": 1
+          },
+          "keywords": [
+            "穿刺 1"
+          ]
+        },
+        {
+          "id": "kas_plasma_hot",
+          "name": "等离子枪（过载）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 5,
+          "crit_dmg": 6,
+          "rules": {
+            "hot": true,
+            "lethal": 5,
+            "piercing": 1
+          },
+          "keywords": [
+            "过热",
+            "致命 5+",
+            "穿刺 1"
+          ]
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_plasma_standard",
+        "kas_plasma_hot",
+        "kas_stock"
+      ],
+      "abilities": [],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_recon",
+      "name": "侦察兵",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "侦察兵"
+      ],
+      "portrait": "res://assets/kasrkin/recon.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/recon.png",
+      "cards": [
+        "res://assets/kasrkin/recon_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_lasgun",
+          "name": "高能激光枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {},
+          "keywords": [],
+          "kas_hotshot": true,
+          "kas_rapid": true
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_lasgun",
+        "kas_stock"
+      ],
+      "abilities": [
+        {
+          "name": "侦察杀戮区",
+          "text": "被选为转移位置的起点时，该计谋免费。"
+        },
+        {
+          "name": "扫描",
+          "text": "1AP。8″ 内的敌军对己方卡舍津射击不可获得遮挡，持续至该特工下次激活或失能。"
+        }
+      ],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_sharpshooter",
+      "name": "神射手",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "神射手",
+        "炮手与神射手"
+      ],
+      "portrait": "res://assets/kasrkin/sharpshooter.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/sharpshooter.png",
+      "cards": [
+        "res://assets/kasrkin/sharpshooter_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_sniper_conceal",
+          "name": "高能精确射手步枪（隐匿）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 2,
+          "normal_dmg": 3,
+          "crit_dmg": 3,
+          "rules": {
+            "devastating": 3,
+            "heavy": true,
+            "silent": true
+          },
+          "keywords": [
+            "毁灭 3",
+            "重型",
+            "安静",
+            "隐匿位置"
+          ],
+          "kas_hotshot": true,
+          "kas_hidden": true
+        },
+        {
+          "id": "kas_sniper_move",
+          "name": "高能精确射手步枪（移动）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {},
+          "keywords": [],
+          "kas_hotshot": true
+        },
+        {
+          "id": "kas_sniper_static",
+          "name": "高能精确射手步枪（静止）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 2,
+          "normal_dmg": 3,
+          "crit_dmg": 3,
+          "rules": {
+            "devastating": 3,
+            "heavy": true
+          },
+          "keywords": [
+            "毁灭 3",
+            "重型"
+          ],
+          "kas_hotshot": true
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_sniper_conceal",
+        "kas_sniper_move",
+        "kas_sniper_static",
+        "kas_stock"
+      ],
+      "abilities": [
+        {
+          "name": "迷彩披风",
+          "text": "被射击时忽略集中，并可在普通掩护下选用额外普通豁免或关键豁免。"
+        },
+        {
+          "name": "隐匿位置",
+          "text": "只能在整场首次射击时选择隐匿模式。"
+        }
+      ],
+      "roster_repeatable": false
+    },
+    {
+      "id": "kas_trooper",
+      "name": "士兵",
+      "role": "士兵",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "士兵"
+      ],
+      "portrait": "res://assets/kasrkin/trooper.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/trooper.png",
+      "cards": [
+        "res://assets/kasrkin/trooper_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_lasgun",
+          "name": "高能激光枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {},
+          "keywords": [],
+          "kas_hotshot": true,
+          "kas_rapid": true
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_lasgun",
+        "kas_stock"
+      ],
+      "abilities": [
+        {
+          "name": "多功能装备",
+          "text": "每转折点本方士兵可各使用一次烟雾与震荡手雷，独立于装备库存。"
+        }
+      ],
+      "roster_repeatable": true
+    },
+    {
+      "id": "kas_vox",
+      "name": "通讯兵",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 28,
+      "base_radius_inches": 0.5511811023622047,
+      "keywords": [
+        "卡舍津",
+        "帝国",
+        "星界军",
+        "通讯兵"
+      ],
+      "portrait": "res://assets/kasrkin/vox.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/kasrkin/vox.png",
+      "cards": [
+        "res://assets/kasrkin/vox_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "kas_lasgun",
+          "name": "高能激光枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {},
+          "keywords": [],
+          "kas_hotshot": true,
+          "kas_rapid": true
+        },
+        {
+          "id": "kas_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 4,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "kas_lasgun",
+        "kas_stock"
+      ],
+      "abilities": [
+        {
+          "name": "战斗通讯",
+          "text": "1AP。给另一名友军增加 1 APL（合计最高 3），持续至其下次激活结束。每次激活可使用两次。"
+        }
+      ],
+      "roster_repeatable": false
+    }
+  ],
+  "rule_entries": [
+    {
+      "id": "kas_skills",
+      "category": "阵营规则",
+      "title": "熟练技巧",
+      "body": "战略计划，选择技能持续至下次战略阶段就绪。",
+      "implemented": true
+    },
+    {
+      "id": "kas_rapid",
+      "category": "阵营规则",
+      "title": "迅速开火",
+      "body": "未移动的激活可用指定武器射击两次。",
+      "implemented": true
+    },
+    {
+      "id": "kas_foregrip",
+      "category": "阵营装备",
+      "title": "前握把",
+      "body": "对 3″ 内目标使用卡面非手枪武器，获得精准 1。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "kas_scope",
+      "category": "阵营装备",
+      "title": "长距离瞄具",
+      "body": "使用高能武器射击 6″ 外目标时获得集中。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "kas_relic",
+      "category": "阵营装备",
+      "title": "卡迪亚圣物",
+      "body": "每转折点一次，至少两个失败时弃一失败，将另一失败保留为普通成功。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "kas_dagger",
+      "category": "阵营装备",
+      "title": "格斗匕首",
+      "body": "全队获得 3 枚攻击骰、4+、3/4 伤害的近战武器。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "kas_elimination",
+      "category": "战略计谋",
+      "title": "灭敌弹幕",
+      "body": "高能射击面对无法保留掩护豁免或受扫描目标，获得关键穿刺 1，齐射枪改为穿刺 1。",
+      "implemented": true
+    },
+    {
+      "id": "kas_engage_cover",
+      "category": "战略计谋",
+      "title": "利用掩体",
+      "body": "被射击时若处于掩护，可重掷一枚防御骰。",
+      "implemented": true
+    },
+    {
+      "id": "kas_sweep",
+      "category": "战略计谋",
+      "title": "肃清扫荡",
+      "body": "射击双方均在标识水平 5″ 内时可取得无休。",
+      "implemented": true
+    },
+    {
+      "id": "kas_relocate",
+      "category": "战略计谋",
+      "title": "转移位置",
+      "body": "TP2 起，以离敌军 3″ 外的友方为中心，让附近合格友军逐一免费冲刺。",
+      "implemented": true
+    },
+    {
+      "id": "kas_seize",
+      "category": "交战计谋",
+      "title": "把握先机",
+      "body": "交战开始，无先手一方可免费执行一项原价 1AP 的非移动行动。",
+      "implemented": true
+    },
+    {
+      "id": "kas_cover_retreat",
+      "category": "交战计谋",
+      "title": "掩护撤退",
+      "body": "后撤动作完成移动后、行动结束前，可由合格友方特工免费射击。",
+      "implemented": true
+    },
+    {
+      "id": "kas_neutralize",
+      "category": "交战计谋",
+      "title": "消灭目标",
+      "body": "在符合条件的射击骰池中重掷任意尚未重掷的攻击骰。",
+      "implemented": true
+    },
+    {
+      "id": "kas_no_ground",
+      "category": "交战计谋",
+      "title": "寸土不让",
+      "body": "在特定时机为任务标识或目标标识赢得双方 APL 总和均为 2 的平局。",
+      "implemented": true
+    }
+  ],
+  "splash": "res://assets/kasrkin/team.png"
+}

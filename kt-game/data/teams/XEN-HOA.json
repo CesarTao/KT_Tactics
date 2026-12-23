@@ -1,0 +1,1209 @@
+{
+  "team_id": "XEN-HOA",
+  "name": "执政官之手",
+  "name_en": "Hand of the Archon",
+  "subtitle": "黑暗灵族 · 阴谋团猎队",
+  "splash": "res://assets/hand_of_archon/team.png",
+  "archetypes": [
+    "侦察",
+    "搜索与摧毁"
+  ],
+  "composition_hint": "大享乐者必选且限 1 名，再选 8 名。特使可重复，炮手与重炮手各限 1 名，全队最多 2 件暗光武器。",
+  "roster_size": 9,
+  "required_leaders": 1,
+  "leader_label": "大享乐者",
+  "repeatable_label": "特使",
+  "roster_keyword_limit": {
+    "keyword": "暗光武器",
+    "limit": 2,
+    "separate_roles": true
+  },
+  "canonical_roster": [
+    "hoa_archsybarite_venom",
+    "hoa_agent",
+    "hoa_duellist",
+    "hoa_disciple",
+    "hoa_elixicant",
+    "hoa_flayer",
+    "hoa_gunner_blaster",
+    "hoa_heavy_lance",
+    "hoa_skysplinter"
+  ],
+  "operatives": [
+    {
+      "id": "hoa_archsybarite_blaster",
+      "name": "大享乐者（爆能手枪／毒刃）",
+      "role": "领袖",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 9,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "队长",
+        "大享乐者"
+      ],
+      "portrait": "res://assets/hand_of_archon/archsybarite.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/archsybarite.png",
+      "cards": [
+        "res://assets/hand_of_archon/archsybarite_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_blast_pistol",
+          "name": "爆能手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8″",
+            "穿刺 2"
+          ],
+          "rules": {
+            "range": 8,
+            "piercing": 2
+          }
+        },
+        {
+          "id": "hoa_venom_blade",
+          "name": "毒刃",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "致命 4+"
+          ],
+          "rules": {
+            "lethal": 4
+          }
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_blast_pistol",
+        "hoa_venom_blade"
+      ],
+      "roster_tags": [
+        "暗光武器"
+      ],
+      "abilities": [
+        {
+          "name": "狡诈",
+          "text": "大享乐者在场时，己方在战略阶段的首个战略计划机会选择跳过，可获得 1CP。任务包战略计划不占用该机会。"
+        },
+        {
+          "name": "痛苦视界",
+          "text": "每次激活限一次，该特工无痛苦指示物时，在射击或近战选择目标时可获得一枚痛苦指示物。"
+        }
+      ]
+    },
+    {
+      "id": "hoa_archsybarite_venom",
+      "name": "大享乐者（毒晶手枪／毒刃）",
+      "role": "领袖",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 9,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "队长",
+        "大享乐者"
+      ],
+      "portrait": "res://assets/hand_of_archon/archsybarite.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/archsybarite.png",
+      "cards": [
+        "res://assets/hand_of_archon/archsybarite_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_splinter_pistol",
+          "name": "毒晶手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8″",
+            "致命 5+"
+          ],
+          "rules": {
+            "range": 8,
+            "lethal": 5
+          }
+        },
+        {
+          "id": "hoa_venom_blade",
+          "name": "毒刃",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "致命 4+"
+          ],
+          "rules": {
+            "lethal": 4
+          }
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_splinter_pistol",
+        "hoa_venom_blade"
+      ],
+      "abilities": [
+        {
+          "name": "狡诈",
+          "text": "大享乐者在场时，己方在战略阶段的首个战略计划机会选择跳过，可获得 1CP。任务包战略计划不占用该机会。"
+        },
+        {
+          "name": "痛苦视界",
+          "text": "每次激活限一次，该特工无痛苦指示物时，在射击或近战选择目标时可获得一枚痛苦指示物。"
+        }
+      ]
+    },
+    {
+      "id": "hoa_archsybarite_whip",
+      "name": "大享乐者（毒晶手枪／折磨之鞭）",
+      "role": "领袖",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 9,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "队长",
+        "大享乐者"
+      ],
+      "portrait": "res://assets/hand_of_archon/archsybarite.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/archsybarite.png",
+      "cards": [
+        "res://assets/hand_of_archon/archsybarite_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_splinter_pistol",
+          "name": "毒晶手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8″",
+            "致命 5+"
+          ],
+          "rules": {
+            "range": 8,
+            "lethal": 5
+          }
+        },
+        {
+          "id": "hoa_torment_whip",
+          "name": "折磨之鞭",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 5,
+          "keywords": [
+            "残暴",
+            "致命 5+",
+            "震荡"
+          ],
+          "rules": {
+            "brutal": true,
+            "lethal": 5,
+            "shock": true
+          }
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_splinter_pistol",
+        "hoa_torment_whip"
+      ],
+      "abilities": [
+        {
+          "name": "狡诈",
+          "text": "大享乐者在场时，己方在战略阶段的首个战略计划机会选择跳过，可获得 1CP。任务包战略计划不占用该机会。"
+        },
+        {
+          "name": "痛苦视界",
+          "text": "每次激活限一次，该特工无痛苦指示物时，在射击或近战选择目标时可获得一枚痛苦指示物。"
+        }
+      ]
+    },
+    {
+      "id": "hoa_archsybarite_power",
+      "name": "大享乐者（毒晶手枪／动力武器）",
+      "role": "领袖",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 9,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "队长",
+        "大享乐者"
+      ],
+      "portrait": "res://assets/hand_of_archon/archsybarite.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/archsybarite.png",
+      "cards": [
+        "res://assets/hand_of_archon/archsybarite_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_splinter_pistol",
+          "name": "毒晶手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8″",
+            "致命 5+"
+          ],
+          "rules": {
+            "range": 8,
+            "lethal": 5
+          }
+        },
+        {
+          "id": "hoa_power_weapon",
+          "name": "动力武器",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "keywords": [
+            "致命 5+"
+          ],
+          "rules": {
+            "lethal": 5
+          }
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_splinter_pistol",
+        "hoa_power_weapon"
+      ],
+      "abilities": [
+        {
+          "name": "狡诈",
+          "text": "大享乐者在场时，己方在战略阶段的首个战略计划机会选择跳过，可获得 1CP。任务包战略计划不占用该机会。"
+        },
+        {
+          "name": "痛苦视界",
+          "text": "每次激活限一次，该特工无痛苦指示物时，在射击或近战选择目标时可获得一枚痛苦指示物。"
+        }
+      ]
+    },
+    {
+      "id": "hoa_archsybarite_rifle",
+      "name": "大享乐者（毒晶步枪／成套刀具）",
+      "role": "领袖",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 9,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "队长",
+        "大享乐者"
+      ],
+      "portrait": "res://assets/hand_of_archon/archsybarite.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/archsybarite.png",
+      "cards": [
+        "res://assets/hand_of_archon/archsybarite_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_splinter_rifle",
+          "name": "毒晶步枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 4,
+          "keywords": [
+            "致命 5+"
+          ],
+          "rules": {
+            "lethal": 5
+          },
+          "hoa_rifle": true
+        },
+        {
+          "id": "hoa_blade_set",
+          "name": "成套刀具",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {},
+          "hoa_blades": true
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_splinter_rifle",
+        "hoa_blade_set"
+      ],
+      "abilities": [
+        {
+          "name": "狡诈",
+          "text": "大享乐者在场时，己方在战略阶段的首个战略计划机会选择跳过，可获得 1CP。任务包战略计划不占用该机会。"
+        },
+        {
+          "name": "痛苦视界",
+          "text": "每次激活限一次，该特工无痛苦指示物时，在射击或近战选择目标时可获得一枚痛苦指示物。"
+        }
+      ]
+    },
+    {
+      "id": "hoa_agent",
+      "name": "特使",
+      "role": "战士",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "特使"
+      ],
+      "portrait": "res://assets/hand_of_archon/agent.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/agent.png",
+      "cards": [
+        "res://assets/hand_of_archon/agent_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_splinter_rifle",
+          "name": "毒晶步枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 4,
+          "keywords": [
+            "致命 5+"
+          ],
+          "rules": {
+            "lethal": 5
+          },
+          "hoa_rifle": true
+        },
+        {
+          "id": "hoa_blade_set",
+          "name": "成套刀具",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {},
+          "hoa_blades": true
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_splinter_rifle",
+        "hoa_blade_set"
+      ],
+      "roster_repeatable": true,
+      "abilities": [
+        {
+          "name": "残暴竞争",
+          "text": "每转折点限一次，当另一己方特工取得痛苦指示物，可让一名无痛苦指示物的己方特使也获得一枚。"
+        }
+      ]
+    },
+    {
+      "id": "hoa_duellist",
+      "name": "猩红决斗家",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "猩红决斗者"
+      ],
+      "portrait": "res://assets/hand_of_archon/duellist.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/duellist.png",
+      "cards": [
+        "res://assets/hand_of_archon/duellist_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_splinter_pistol",
+          "name": "毒晶手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8″",
+            "致命 5+"
+          ],
+          "rules": {
+            "range": 8,
+            "lethal": 5
+          }
+        },
+        {
+          "id": "hoa_razorflail",
+          "name": "剃刀链枷",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 2,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "残暴",
+            "挥打"
+          ],
+          "rules": {
+            "brutal": true,
+            "hoa_lash": true
+          }
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_splinter_pistol",
+        "hoa_razorflail"
+      ],
+      "abilities": [
+        {
+          "name": "暴力演出",
+          "text": "每转折点限一次，在控制范围内击倒敌方特工时，可恐吓距自己或被击倒者 6″ 内且可见的另一名敌人。该敌人至下一转折点无法控制标识、拾取标识或执行任务行动。"
+        },
+        {
+          "name": "猩红决斗者",
+          "text": "同一次激活可执行两次近战。剃刀链枷一次格挡可抵挡两个未结算成功，仍受骰面等级限制。"
+        }
+      ]
+    },
+    {
+      "id": "hoa_disciple",
+      "name": "叶琳德拉信徒",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "叶琳德拉信徒"
+      ],
+      "portrait": "res://assets/hand_of_archon/disciple.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/disciple.png",
+      "cards": [
+        "res://assets/hand_of_archon/disciple_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_stinger_pistol",
+          "name": "毒刺手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 5,
+          "keywords": [
+            "范围 8″",
+            "致命 5+",
+            "毒刺"
+          ],
+          "rules": {
+            "range": 8,
+            "lethal": 5,
+            "hoa_stinger": true
+          }
+        },
+        {
+          "id": "hoa_blade_set",
+          "name": "成套刀具",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {},
+          "hoa_blades": true
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_stinger_pistol",
+        "hoa_blade_set"
+      ],
+      "abilities": [
+        {
+          "name": "毒刺",
+          "text": "该武器击倒目标时，对离其 2″ 内、可见的其他特工各造成 D3 点伤害。由此击倒的新目标继续触发。"
+        },
+        {
+          "name": "折磨手雷 · 1AP",
+          "text": "选择 6″ 内可见敌人，对其及 1″ 内全部其他特工执行中毒测试。成功时造成 D3 点伤害并给予中毒指示物，中毒者激活时再受 D3 点伤害。敌人控制范围内不可使用。"
+        }
+      ]
+    },
+    {
+      "id": "hoa_elixicant",
+      "name": "酏剂师",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "酏剂师"
+      ],
+      "portrait": "res://assets/hand_of_archon/elixicant.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/elixicant.png",
+      "cards": [
+        "res://assets/hand_of_archon/elixicant_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_splinter_rifle",
+          "name": "毒晶步枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 4,
+          "keywords": [
+            "致命 5+"
+          ],
+          "rules": {
+            "lethal": 5
+          },
+          "hoa_rifle": true
+        },
+        {
+          "id": "hoa_syringe",
+          "name": "激素注射枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 0,
+          "crit_dmg": 0,
+          "keywords": [
+            "范围 3″",
+            "致命 3+",
+            "眩晕"
+          ],
+          "rules": {
+            "range": 3,
+            "lethal": 3,
+            "stun": true
+          }
+        },
+        {
+          "id": "hoa_blade_set",
+          "name": "成套刀具",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {},
+          "hoa_blades": true
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_splinter_rifle",
+        "hoa_syringe",
+        "hoa_blade_set"
+      ],
+      "abilities": [
+        {
+          "name": "战斗药剂",
+          "text": "编成结束且酏剂师出战时，为全队选择痛苦使者、肾上腺素或激越药。"
+        },
+        {
+          "name": "阴谋团酏剂师 · 1AP",
+          "text": "选择 3″ 内可见的己方执政官之手特工，恢复 2D3 耐伤或替换其战斗药剂。敌人控制范围内不可使用。"
+        }
+      ]
+    },
+    {
+      "id": "hoa_flayer",
+      "name": "剥皮者",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "剥皮者"
+      ],
+      "portrait": "res://assets/hand_of_archon/flayer.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/flayer.png",
+      "cards": [
+        "res://assets/hand_of_archon/flayer_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_flayer_blade",
+          "name": "塑苦刃",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "无休",
+            "剥皮"
+          ],
+          "rules": {
+            "ceaseless": true,
+            "hoa_flayer": true
+          }
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_flayer_blade"
+      ],
+      "abilities": [
+        {
+          "name": "不觉疼痛",
+          "text": "普通或关键伤害数值至少 3 的攻击骰伤害减少 1。"
+        },
+        {
+          "name": "剥皮",
+          "text": "每次战斗使用塑苦刃首次以关键成功出击时，可让 6″ 内一名己方特工获得一枚痛苦指示物。"
+        }
+      ]
+    },
+    {
+      "id": "hoa_gunner_blaster",
+      "name": "炮手（爆能枪）",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "炮手"
+      ],
+      "portrait": "res://assets/hand_of_archon/gunner.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/gunner.png",
+      "cards": [
+        "res://assets/hand_of_archon/gunner_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_blaster",
+          "name": "爆能枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "穿刺 2"
+          ],
+          "rules": {
+            "piercing": 2
+          }
+        },
+        {
+          "id": "hoa_blade_set",
+          "name": "成套刀具",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {},
+          "hoa_blades": true
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_blaster",
+        "hoa_blade_set"
+      ],
+      "roster_unique_group": "炮手",
+      "roster_tags": [
+        "暗光武器"
+      ]
+    },
+    {
+      "id": "hoa_gunner_shredder",
+      "name": "炮手（破裂枪）",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "炮手"
+      ],
+      "portrait": "res://assets/hand_of_archon/gunner.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/gunner.png",
+      "cards": [
+        "res://assets/hand_of_archon/gunner_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_shredder",
+          "name": "破裂枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "撕裂",
+            "洪流 2″"
+          ],
+          "rules": {
+            "rending": true,
+            "torrent": 2
+          }
+        },
+        {
+          "id": "hoa_blade_set",
+          "name": "成套刀具",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {},
+          "hoa_blades": true
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_shredder",
+        "hoa_blade_set"
+      ],
+      "roster_unique_group": "炮手"
+    },
+    {
+      "id": "hoa_heavy_lance",
+      "name": "重炮手（暗黑光矛）",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "重炮手"
+      ],
+      "portrait": "res://assets/hand_of_archon/heavy.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/heavy.png",
+      "cards": [
+        "res://assets/hand_of_archon/heavy_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_dark_lance",
+          "name": "暗黑光矛",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 6,
+          "crit_dmg": 7,
+          "keywords": [
+            "重型（仅限冲刺）",
+            "穿刺 2"
+          ],
+          "rules": {
+            "heavy": true,
+            "heavy_dash_only": true,
+            "piercing": 2
+          }
+        },
+        {
+          "id": "hoa_blade_set",
+          "name": "成套刀具",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {},
+          "hoa_blades": true
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_dark_lance",
+        "hoa_blade_set"
+      ],
+      "roster_unique_group": "重炮手",
+      "roster_tags": [
+        "暗光武器"
+      ]
+    },
+    {
+      "id": "hoa_heavy_cannon",
+      "name": "重炮手（毒晶炮）",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "重炮手"
+      ],
+      "portrait": "res://assets/hand_of_archon/heavy.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/heavy.png",
+      "cards": [
+        "res://assets/hand_of_archon/heavy_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_splinter_cannon_focus",
+          "name": "毒晶炮（集中）",
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 5,
+          "keywords": [
+            "重型（仅限冲刺）",
+            "致命 5+"
+          ],
+          "rules": {
+            "heavy": true,
+            "heavy_dash_only": true,
+            "lethal": 5
+          }
+        },
+        {
+          "id": "hoa_splinter_cannon_sweep",
+          "name": "毒晶炮（扫射）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 5,
+          "keywords": [
+            "重型（仅限冲刺）",
+            "洪流 1″",
+            "致命 5+"
+          ],
+          "rules": {
+            "heavy": true,
+            "heavy_dash_only": true,
+            "torrent": 1,
+            "lethal": 5
+          }
+        },
+        {
+          "id": "hoa_blade_set",
+          "name": "成套刀具",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {},
+          "hoa_blades": true
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_splinter_cannon_focus",
+        "hoa_splinter_cannon_sweep",
+        "hoa_blade_set"
+      ],
+      "roster_unique_group": "重炮手"
+    },
+    {
+      "id": "hoa_skysplinter",
+      "name": "天裂刺客",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 7,
+      "save": 4,
+      "wounds": 8,
+      "base_mm": 25,
+      "base_radius_inches": 0.4921259842519685,
+      "keywords": [
+        "执政官之手",
+        "艾达灵族",
+        "黑暗灵族",
+        "天裂刺客"
+      ],
+      "portrait": "res://assets/hand_of_archon/skysplinter.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/hand_of_archon/skysplinter.png",
+      "cards": [
+        "res://assets/hand_of_archon/skysplinter_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "hoa_razorwing",
+          "name": "刃翼",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 4,
+          "normal_dmg": 1,
+          "crit_dmg": 2,
+          "keywords": [
+            "集中",
+            "追踪",
+            "安静"
+          ],
+          "rules": {
+            "saturate": true,
+            "seek": true,
+            "silent": true
+          }
+        },
+        {
+          "id": "hoa_splinter_carbine",
+          "name": "毒晶卡宾枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 2,
+          "normal_dmg": 2,
+          "crit_dmg": 2,
+          "keywords": [
+            "致命 5+",
+            "毁灭 2"
+          ],
+          "rules": {
+            "lethal": 5,
+            "devastating": 2
+          }
+        },
+        {
+          "id": "hoa_blade_set",
+          "name": "成套刀具",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {},
+          "hoa_blades": true
+        }
+      ],
+      "default_weapon_ids": [
+        "hoa_razorwing",
+        "hoa_splinter_carbine",
+        "hoa_blade_set"
+      ],
+      "abilities": [
+        {
+          "name": "预示",
+          "text": "装备选择期间指定一名敌方或其他己方特工，公开装备时揭示。敌方目标的攻击和防御骰须重掷所有 6，己方目标可重掷任意 1。"
+        },
+        {
+          "name": "无情猎手",
+          "text": "该次激活未用标记时可射击两次，其中正好一次使用刃翼。"
+        },
+        {
+          "name": "标记 · 1AP",
+          "text": "选择可见敌人；本转折点射击该目标时可使用追踪轻型并取消其遮挡。敌人控制范围内不可使用。"
+        }
+      ]
+    }
+  ],
+  "rule_entries": [
+    {
+      "id": "hoa_pain",
+      "category": "阵营规则",
+      "title": "痛苦之力",
+      "body": "一项行动首次使敌人受创或将其击倒时可积累痛苦。消费痛苦可在适用时点增加 APL、恢复耐伤、免费冲刺或重掷同点数骰。感官刺激与其他激励分别计次。",
+      "implemented": true
+    },
+    {
+      "id": "hoa_rifles",
+      "category": "阵营规则",
+      "title": "步枪",
+      "body": "该次激活尚未冲锋、后撤或转移时，毒晶步枪获得精准 1；射击之后不限制行动。",
+      "implemented": true
+    },
+    {
+      "id": "hoa_chain_trap",
+      "category": "阵营装备",
+      "title": "链式陷阱",
+      "body": "敌方准备后撤且仅被一名己方特工控制时可测试。敌人耐伤属性更高则掷 1 枚 D6，否则掷 2 枚。任一结果 4+ 时，该敌人本次激活或反应不能后撤，且未消耗 AP；本转折点不能再使用。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "hoa_blades",
+      "category": "阵营装备",
+      "title": "凶险利刃",
+      "body": "己方成套刀具的攻击属性加 1。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "hoa_coating",
+      "category": "阵营装备",
+      "title": "剧毒涂层",
+      "body": "每转折点两次，近战或反击选择武器时可使其在该流程内获得致命 5+。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "hoa_refined",
+      "category": "阵营装备",
+      "title": "精炼毒药",
+      "body": "每转折点两次，选择指定毒晶武器射击时，该次行动的普通伤害加 1。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "hoa_blade_artists",
+      "category": "战略计谋",
+      "title": "刀艺师",
+      "body": "己方近战武器获得撕裂。",
+      "implemented": true
+    },
+    {
+      "id": "hoa_sadists",
+      "category": "战略计谋",
+      "title": "无情施虐者",
+      "body": "己方对已掉血的敌人射击或主动近战时拥有平衡。",
+      "implemented": true
+    },
+    {
+      "id": "hoa_darkness",
+      "category": "战略计谋",
+      "title": "死亡从暗中袭来",
+      "body": "激活时改命令前可选一个无法把己方当作有效目标的敌人。该次激活首次对它射击或近战时可将一枚普通成功升级为关键成功。",
+      "implemented": true
+    },
+    {
+      "id": "hoa_dwellers",
+      "category": "战略计谋",
+      "title": "夜之住民",
+      "body": "己方特工距所有敌人超过 2″，被射击时若地形造成阻碍或底盘部分处于制高点下方，可重掷一枚防御骰。",
+      "implemented": true
+    },
+    {
+      "id": "hoa_cruel",
+      "category": "交战计谋",
+      "title": "残酷诡计",
+      "body": "己方特工激活中行动前后可用，该次激活的后撤少花 1AP。",
+      "implemented": true
+    },
+    {
+      "id": "hoa_venomous_scheme",
+      "category": "交战计谋",
+      "title": "邪恶计划",
+      "body": "敌人使用耗费 CP 的交战计谋后可用，将其下一次使用同一计谋的费用提高 1CP。该效果结束前不能再次使用。",
+      "implemented": true
+    },
+    {
+      "id": "hoa_arrogance",
+      "category": "交战计谋",
+      "title": "可憎傲慢",
+      "body": "轮到己方激活特工时可跳过这次激活。",
+      "implemented": true
+    },
+    {
+      "id": "hoa_prey",
+      "category": "交战计谋",
+      "title": "掠食伤者",
+      "body": "对已掉血的敌人射击或主动近战并掷完攻击骰后，可重掷所选攻击骰。",
+      "implemented": true
+    }
+  ]
+}

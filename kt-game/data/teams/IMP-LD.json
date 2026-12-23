@@ -1,0 +1,717 @@
+{
+  "team_id": "IMP-LD",
+  "name": "咒缚军团",
+  "name_en": "Legion of the Damned",
+  "subtitle": "帝国 · 阿斯塔特修会",
+  "archetypes": [
+    "搜索与摧毁",
+    "安全保护"
+  ],
+  "composition_hint": "军士与 7 名特工。炮手、旗手、灼焰者各限一名，诡影可重复。军士与另一人先部署。",
+  "roster_size": 8,
+  "required_leaders": 1,
+  "leader_label": "军士",
+  "repeatable_label": "诡影",
+  "canonical_roster": [
+    "ld_sword",
+    "ld_ancient",
+    "ld_melta",
+    "ld_flamer",
+    "ld_spectral",
+    "ld_spectral",
+    "ld_spectral",
+    "ld_spectral"
+  ],
+  "operatives": [
+    {
+      "id": "ld_sword",
+      "name": "咒缚军士 · 焰燃之剑",
+      "role": "领袖",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 13,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "咒缚军团",
+        "帝国",
+        "阿斯塔特修会",
+        "军士",
+        "队长"
+      ],
+      "portrait": "res://assets/legion/sergeant.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/legion/sergeant.png",
+      "cards": [
+        "res://assets/legion/sergeant_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ld_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "range": 8
+          },
+          "keywords": [
+            "范围 8″"
+          ]
+        },
+        {
+          "id": "ld_blade",
+          "name": "焰燃之剑",
+          "kind": "melee",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "rules": {
+            "lethal": 5
+          },
+          "keywords": [
+            "致命 5+"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ld_pistol",
+        "ld_blade"
+      ],
+      "abilities": [
+        {
+          "id": "ld_sergeant",
+          "name": "紧握现实",
+          "text": "焚身业火等级 +1。反应前可改变命令。"
+        },
+        {
+          "id": "ld_halo",
+          "name": "钢铁光环",
+          "text": "每场一次，可无视一枚攻击骰造成的普通伤害。"
+        }
+      ]
+    },
+    {
+      "id": "ld_chain",
+      "name": "咒缚军士 · 链锯剑",
+      "role": "领袖",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 13,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "咒缚军团",
+        "帝国",
+        "阿斯塔特修会",
+        "军士",
+        "队长"
+      ],
+      "portrait": "res://assets/legion/sergeant.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/legion/sergeant.png",
+      "cards": [
+        "res://assets/legion/sergeant_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ld_pp0",
+          "name": "等离子手枪（标准）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 5,
+          "rules": {
+            "piercing": 1,
+            "range": 8
+          },
+          "keywords": [
+            "范围 8″",
+            "穿刺 1"
+          ]
+        },
+        {
+          "id": "ld_pp1",
+          "name": "等离子手枪（过载）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "rules": {
+            "piercing": 1,
+            "range": 8,
+            "hot": true,
+            "lethal": 5
+          },
+          "keywords": [
+            "范围 8″",
+            "过热",
+            "致命 5+",
+            "穿刺 1"
+          ]
+        },
+        {
+          "id": "ld_chainsword",
+          "name": "链锯剑",
+          "kind": "melee",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "ld_pp0",
+        "ld_pp1",
+        "ld_chainsword"
+      ],
+      "abilities": [
+        {
+          "id": "ld_sergeant",
+          "name": "紧握现实",
+          "text": "焚身业火等级 +1。反应前可改变命令。"
+        },
+        {
+          "id": "ld_halo",
+          "name": "钢铁光环",
+          "text": "每场一次，可无视一枚攻击骰造成的普通伤害。"
+        }
+      ]
+    },
+    {
+      "id": "ld_ancient",
+      "name": "咒缚旗手",
+      "role": "旗手",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 12,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "咒缚军团",
+        "帝国",
+        "阿斯塔特修会",
+        "旗手"
+      ],
+      "portrait": "res://assets/legion/ancient.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/legion/ancient.png",
+      "cards": [
+        "res://assets/legion/ancient_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ld_bolt",
+          "name": "爆矢枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {},
+          "keywords": []
+        },
+        {
+          "id": "ld_spectre",
+          "name": "诡影武器",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "brutal": true
+          },
+          "keywords": [
+            "残暴"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ld_bolt",
+        "ld_spectre"
+      ],
+      "abilities": [
+        {
+          "id": "ld_ancient",
+          "name": "殁亡旌旗 · 持徽手",
+          "text": "每转折点一次，6″ 内可见的己方特工激活或具现时，其业火等级本转折点 +1。判定标识控制权时旗手 APL 视为高 1。"
+        }
+      ]
+    },
+    {
+      "id": "ld_melta",
+      "name": "咒缚炮手 · 热熔枪",
+      "role": "炮手",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 12,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "咒缚军团",
+        "帝国",
+        "阿斯塔特修会",
+        "炮手"
+      ],
+      "portrait": "res://assets/legion/gunner.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/legion/gunner.png",
+      "cards": [
+        "res://assets/legion/gunner_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ld_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "range": 8
+          },
+          "keywords": [
+            "范围 8″"
+          ]
+        },
+        {
+          "id": "ld_melta",
+          "name": "热熔枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 6,
+          "crit_dmg": 3,
+          "rules": {
+            "range": 6,
+            "devastating": 4,
+            "piercing": 2
+          },
+          "keywords": [
+            "范围 6″",
+            "毁灭 4",
+            "穿刺 2"
+          ]
+        },
+        {
+          "id": "ld_spectre",
+          "name": "诡影武器",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "brutal": true
+          },
+          "keywords": [
+            "残暴"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ld_pistol",
+        "ld_melta",
+        "ld_spectre"
+      ],
+      "abilities": [],
+      "roster_unique_group": "ld_gunner"
+    },
+    {
+      "id": "ld_plasma",
+      "name": "咒缚炮手 · 等离子枪",
+      "role": "炮手",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 12,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "咒缚军团",
+        "帝国",
+        "阿斯塔特修会",
+        "炮手"
+      ],
+      "portrait": "res://assets/legion/gunner.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/legion/gunner.png",
+      "cards": [
+        "res://assets/legion/gunner_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ld_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "range": 8
+          },
+          "keywords": [
+            "范围 8″"
+          ]
+        },
+        {
+          "id": "ld_pg0",
+          "name": "等离子枪（标准）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "rules": {
+            "piercing": 1
+          },
+          "keywords": [
+            "穿刺 1"
+          ]
+        },
+        {
+          "id": "ld_pg1",
+          "name": "等离子枪（过载）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 5,
+          "crit_dmg": 6,
+          "rules": {
+            "piercing": 1,
+            "hot": true,
+            "lethal": 5
+          },
+          "keywords": [
+            "过热",
+            "致命 5+",
+            "穿刺 1"
+          ]
+        },
+        {
+          "id": "ld_spectre",
+          "name": "诡影武器",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "brutal": true
+          },
+          "keywords": [
+            "残暴"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ld_pistol",
+        "ld_pg0",
+        "ld_pg1",
+        "ld_spectre"
+      ],
+      "abilities": [],
+      "roster_unique_group": "ld_gunner"
+    },
+    {
+      "id": "ld_flamer",
+      "name": "咒缚灼焰者",
+      "role": "灼焰者",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 12,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "咒缚军团",
+        "帝国",
+        "阿斯塔特修会",
+        "灼焰者"
+      ],
+      "portrait": "res://assets/legion/flamer.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/legion/flamer.png",
+      "cards": [
+        "res://assets/legion/flamer_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ld_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "range": 8
+          },
+          "keywords": [
+            "范围 8″"
+          ]
+        },
+        {
+          "id": "ld_standard",
+          "name": "重型火焰喷射器（标准）",
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": 2,
+          "normal_dmg": 3,
+          "crit_dmg": 3,
+          "rules": {
+            "range": 8,
+            "heavy": true,
+            "heavy_move_only": "reposition",
+            "saturate": true,
+            "torrent": 2
+          },
+          "keywords": [
+            "范围 8″",
+            "重型（仅限转移）",
+            "集中",
+            "洪流 2″"
+          ]
+        },
+        {
+          "id": "ld_wave",
+          "name": "重型火焰喷射器（炽浪）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 2,
+          "normal_dmg": 3,
+          "crit_dmg": 3,
+          "rules": {
+            "range": 4,
+            "heavy": true,
+            "heavy_move_only": "reposition",
+            "saturate": true,
+            "seek_light": true,
+            "torrent": 0
+          },
+          "keywords": [
+            "范围 4″",
+            "重型（仅限转移）",
+            "集中",
+            "追踪轻型",
+            "洪流 0″"
+          ]
+        },
+        {
+          "id": "ld_spectre",
+          "name": "诡影武器",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "brutal": true
+          },
+          "keywords": [
+            "残暴"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ld_pistol",
+        "ld_standard",
+        "ld_wave",
+        "ld_spectre"
+      ],
+      "abilities": [
+        {
+          "id": "ld_flamer",
+          "name": "炽火先锋",
+          "text": "具现的这次激活无视数据卡武器的重型。"
+        }
+      ]
+    },
+    {
+      "id": "ld_spectral",
+      "name": "咒缚诡影",
+      "role": "诡影",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 12,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "咒缚军团",
+        "帝国",
+        "阿斯塔特修会",
+        "诡影"
+      ],
+      "portrait": "res://assets/legion/spectral.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/legion/spectral.png",
+      "cards": [
+        "res://assets/legion/spectral_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ld_bolt",
+          "name": "爆矢枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {},
+          "keywords": []
+        },
+        {
+          "id": "ld_spectre",
+          "name": "诡影武器",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "brutal": true
+          },
+          "keywords": [
+            "残暴"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ld_bolt",
+        "ld_spectre"
+      ],
+      "abilities": [
+        {
+          "id": "ld_spectral",
+          "name": "复仇烈焰",
+          "text": "具现时可视为冲刺代替转移，或本次激活业火等级 +1。"
+        }
+      ],
+      "roster_repeatable": true
+    }
+  ],
+  "rule_entries": [
+    {
+      "id": "ld_arrival",
+      "category": "阵营规则",
+      "title": "应援而至",
+      "body": "部署军士与另一名特工。前三个转折点各放置两枚具现标识，范围为降落区向外延伸转折点数的两倍英寸。场上无人就绪后，可逐个激活预备队，每转折点至多两人。底座完全位于降落区内，或与具现标识的控制范围相交即可，允许底座伸出具现区域。区外消耗一枚标识，区外或处于敌方控制范围须交战。视为已免费转移。",
+      "implemented": true
+    },
+    {
+      "id": "ld_fire",
+      "category": "阵营规则",
+      "title": "焚身业火",
+      "body": "等级等于转折点数，最多提升一级且不超过四。二级起基础 APL 3，任意命令可反应。三级起可双近战或双射击，双射击至少一次使用爆矢枪或爆矢手枪。四级武器两项伤害 +1，激活或反应结束时每击杀一人投一枚 D3，出现 1 则对 2″ 内可见敌人分别造成 D3 点伤害，自身残废。",
+      "implemented": true
+    },
+    {
+      "id": "ld_shells",
+      "category": "阵营装备",
+      "title": "幽魂子弹",
+      "body": "每转折点一次，射击时使爆矢枪或爆矢手枪本转折点获得集中与毁灭 1。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": true
+    },
+    {
+      "id": "ld_tarot",
+      "category": "阵营装备",
+      "title": "帝国塔罗占卜师",
+      "body": "就绪步骤投三枚 D6，重复获得 1CP，全同获得 2CP 并停用。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": true
+    },
+    {
+      "id": "ld_seal",
+      "category": "阵营装备",
+      "title": "憎恶封印",
+      "body": "每转折点一次，射击、近战或反击掷出至少两枚失败时，将一枚置为普通成功。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": true
+    },
+    {
+      "id": "ld_ghost",
+      "category": "阵营装备",
+      "title": "幽火",
+      "body": "每转折点一次，敌人冲锋结束时控制己方特工，对其造成 D3 点伤害。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": true
+    },
+    {
+      "id": "ld_bolts",
+      "category": "战略计谋",
+      "title": "咒缚爆矢",
+      "body": "业火等级不低于目标 APL 时爆矢手枪和爆矢枪获得致命 5+。",
+      "implemented": true
+    },
+    {
+      "id": "ld_malice",
+      "category": "战略计谋",
+      "title": "炽热恨意",
+      "body": "获得等同转折点数的恨意点。重掷前成功数少于业火等级时，可花费一点重掷一枚攻击骰。",
+      "implemented": true
+    },
+    {
+      "id": "ld_heal",
+      "category": "战略计谋",
+      "title": "不灭精魂",
+      "body": "一名特工立即恢复等同业火等级的已失去耐伤。",
+      "implemented": true
+    },
+    {
+      "id": "ld_might",
+      "category": "战略计谋",
+      "title": "超自然伟力",
+      "body": "近战攻击属性 +1，至多 5。",
+      "implemented": true
+    },
+    {
+      "id": "ld_fear",
+      "category": "交战计谋",
+      "title": "惊惧突袭",
+      "body": "击杀时选择受害者 3″ 内可见的另一名敌方特工，APL -1 至其下次激活结束。",
+      "implemented": true
+    },
+    {
+      "id": "ld_martyr",
+      "category": "交战计谋",
+      "title": "永恒殉道者",
+      "body": "交战命令激活结束且未消散，对自身和 2″ 内可见敌人各造成 D3 点伤害。",
+      "implemented": true
+    },
+    {
+      "id": "ld_form",
+      "category": "交战计谋",
+      "title": "诡影形体",
+      "body": "一次移动的移动属性 -2″，可穿越地形，须合法落位。",
+      "implemented": true
+    },
+    {
+      "id": "ld_wrath",
+      "category": "交战计谋",
+      "title": "帝皇之怒",
+      "body": "对己方领地内敌人掷攻击骰后，获得无休至激活结束。具现的本次激活改为毫不留情。",
+      "implemented": true
+    }
+  ],
+  "splash": "res://assets/legion/team.png"
+}

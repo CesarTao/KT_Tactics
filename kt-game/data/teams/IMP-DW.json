@@ -1,0 +1,1071 @@
+{
+  "team_id": "IMP-DW",
+  "name": "死亡守望",
+  "name_en": "Deathwatch",
+  "subtitle": "帝国 · 阿斯塔特特修会",
+  "archetypes": [
+    "搜索与摧毁",
+    "安全保护"
+  ],
+  "composition_hint": "选择 5 名不同特工，重装型装甲限 1 名。守望军士可选。",
+  "roster_size": 5,
+  "required_leaders": 0,
+  "roster_keyword_limit": {
+    "keyword": "重装型装甲",
+    "limit": 1
+  },
+  "canonical_roster": [
+    "dw_sergeant",
+    "dw_protector",
+    "dw_blademaster",
+    "dw_bombard",
+    "dw_marksman"
+  ],
+  "operatives": [
+    {
+      "id": "dw_sergeant",
+      "name": "守望军士",
+      "role": "领袖",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 15,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "守望军士"
+      ],
+      "portrait": "res://assets/deathwatch/dw_sergeant.jpg",
+      "portrait_focus_x": 0.45,
+      "cards": [
+        "res://assets/deathwatch/dw_sergeant_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_sergeant_plasma_standard",
+          "name": "等离子手枪（标准）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 5,
+          "keywords": [
+            "范围 8\"",
+            "穿刺 1"
+          ],
+          "rules": {
+            "range": 8,
+            "piercing": 1
+          }
+        },
+        {
+          "id": "dw_sergeant_plasma_overcharge",
+          "name": "等离子手枪（过载）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "范围 8\"",
+            "过热",
+            "致命 5+",
+            "穿刺 1"
+          ],
+          "rules": {
+            "range": 8,
+            "hot": true,
+            "lethal": 5,
+            "piercing": 1
+          }
+        },
+        {
+          "id": "dw_sergeant_power_weapon",
+          "name": "动力武器",
+          "kind": "melee",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "keywords": [
+            "致命 5+"
+          ],
+          "rules": {
+            "lethal": 5
+          }
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_sergeant_plasma_standard",
+        "dw_sergeant_plasma_overcharge",
+        "dw_sergeant_power_weapon"
+      ],
+      "abilities": [
+        {
+          "name": "适应性军火库",
+          "text": "编入守望军士时，可额外选择一个装备选项。"
+        },
+        {
+          "name": "战略指挥",
+          "text": "守望军士存活并在场时，首次使用死亡守望战略计谋和首次使用死亡守望交战计谋各自动免费一次。"
+        }
+      ],
+      "extra_equipment": 1
+    },
+    {
+      "id": "dw_protector",
+      "name": "庇护者",
+      "role": "专精",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 2,
+      "wounds": 15,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "庇护者"
+      ],
+      "portrait": "res://assets/deathwatch/dw_protector.jpg",
+      "portrait_focus_x": 0.53,
+      "cards": [
+        "res://assets/deathwatch/dw_protector_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_bolt_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8\""
+          ],
+          "rules": {
+            "range": 8
+          }
+        },
+        {
+          "id": "dw_protector_maul_shield",
+          "name": "动力槌和风暴盾",
+          "kind": "melee",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "keywords": [
+            "震荡",
+            "护盾"
+          ],
+          "rules": {
+            "shock": true,
+            "shield": true
+          }
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_bolt_pistol",
+        "dw_protector_maul_shield"
+      ],
+      "abilities": [
+        {
+          "name": "风暴盾",
+          "text": "被射击时，将对方武器的穿刺数值减少 1。"
+        },
+        {
+          "name": "护盾",
+          "text": "以动力槌和风暴盾近战或反击时，每次格挡最多可格挡两个未结算成功。"
+        }
+      ]
+    },
+    {
+      "id": "dw_blademaster",
+      "name": "剑术大师",
+      "role": "专精",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 15,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "剑术大师"
+      ],
+      "portrait": "res://assets/deathwatch/dw_blademaster.jpg",
+      "portrait_focus_x": 0.61,
+      "cards": [
+        "res://assets/deathwatch/dw_blademaster_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_special_pistol",
+          "name": "特种爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8\"",
+            "穿刺 1"
+          ],
+          "rules": {
+            "range": 8,
+            "piercing": 1
+          }
+        },
+        {
+          "id": "dw_blade_duel",
+          "name": "异形相位剑（决斗）",
+          "kind": "melee",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "keywords": [
+            "残暴",
+            "致命 5+"
+          ],
+          "rules": {
+            "brutal": true,
+            "lethal": 5
+          }
+        },
+        {
+          "id": "dw_blade_sweep",
+          "name": "异形相位剑（相位横扫）",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "keywords": [
+            "残暴",
+            "致命 5+",
+            "相位横扫"
+          ],
+          "rules": {
+            "brutal": true,
+            "lethal": 5,
+            "phase_sweep": true
+          }
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_special_pistol",
+        "dw_blade_duel",
+        "dw_blade_sweep"
+      ],
+      "abilities": [
+        {
+          "name": "适应性剑术",
+          "text": "可忽略对相位剑命中的修正。近战或反击时可在正常流程前先格挡一次。"
+        },
+        {
+          "name": "相位横扫",
+          "text": "仍能继续战斗时，可用横扫档连续免费近战，每次激活或反应对范围内每名敌人最多一次。"
+        }
+      ]
+    },
+    {
+      "id": "dw_bombard",
+      "name": "轰击手",
+      "role": "专精",
+      "apl": 3,
+      "move_inches": 5,
+      "save": 3,
+      "wounds": 18,
+      "base_mm": 40,
+      "base_radius_inches": 0.7874015748031497,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "重装型装甲",
+        "轰击手"
+      ],
+      "portrait": "res://assets/deathwatch/dw_bombard.jpg",
+      "portrait_focus_x": 0.47,
+      "cards": [
+        "res://assets/deathwatch/dw_bombard_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_bolt_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8\""
+          ],
+          "rules": {
+            "range": 8
+          }
+        },
+        {
+          "id": "dw_bombard_slug",
+          "name": "破片炮（弹头）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 5,
+          "crit_dmg": 7,
+          "keywords": [
+            "穿刺 1",
+            "撕裂"
+          ],
+          "rules": {
+            "piercing": 1,
+            "rending": true
+          }
+        },
+        {
+          "id": "dw_bombard_frag",
+          "name": "破片炮（弹片）",
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "洪流 2\""
+          ],
+          "rules": {
+            "torrent": 2
+          }
+        },
+        {
+          "id": "dw_fists",
+          "name": "双拳",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {}
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_bolt_pistol",
+        "dw_bombard_slug",
+        "dw_bombard_frag",
+        "dw_fists"
+      ],
+      "abilities": [],
+      "card_notice": "项目修订：破片炮（弹头）拥有「穿刺 1」和「撕裂」。"
+    },
+    {
+      "id": "dw_breacher",
+      "name": "突破手",
+      "role": "专精",
+      "apl": 3,
+      "move_inches": 5,
+      "save": 3,
+      "wounds": 18,
+      "base_mm": 40,
+      "base_radius_inches": 0.7874015748031497,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "重装型装甲",
+        "突破手"
+      ],
+      "portrait": "res://assets/deathwatch/dw_breacher.jpg",
+      "portrait_focus_x": 0.34,
+      "cards": [
+        "res://assets/deathwatch/dw_breacher_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_breacher_launcher_frag",
+          "name": "下挂榴弹发射器（破片）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 4,
+          "keywords": [
+            "爆炸 2\""
+          ],
+          "rules": {
+            "blast": 2
+          }
+        },
+        {
+          "id": "dw_breacher_launcher_krak",
+          "name": "下挂榴弹发射器（穿甲）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "穿刺 1"
+          ],
+          "rules": {
+            "piercing": 1
+          }
+        },
+        {
+          "id": "dw_breacher_bolter",
+          "name": "地狱风暴爆矢步枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "洪流 1\""
+          ],
+          "rules": {
+            "torrent": 1
+          }
+        },
+        {
+          "id": "dw_breacher_melta",
+          "name": "热熔炸弹",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 5,
+          "crit_dmg": 3,
+          "keywords": [
+            "范围 3\"",
+            "毁灭 3",
+            "重型（仅限转移）",
+            "有限 1",
+            "穿刺 2"
+          ],
+          "rules": {
+            "range": 3,
+            "devastating": 3,
+            "heavy": true,
+            "heavy_move_only": "reposition",
+            "limited": 1,
+            "piercing": 2
+          }
+        },
+        {
+          "id": "dw_fists",
+          "name": "双拳",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {}
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_breacher_launcher_frag",
+        "dw_breacher_launcher_krak",
+        "dw_breacher_bolter",
+        "dw_breacher_melta",
+        "dw_fists"
+      ],
+      "abilities": []
+    },
+    {
+      "id": "dw_crusher",
+      "name": "粉碎者",
+      "role": "专精",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 15,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "粉碎者"
+      ],
+      "portrait": "res://assets/deathwatch/dw_crusher.jpg",
+      "portrait_focus_x": 0.55,
+      "cards": [
+        "res://assets/deathwatch/dw_crusher_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_bolt_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8\""
+          ],
+          "rules": {
+            "range": 8
+          }
+        },
+        {
+          "id": "dw_crusher_hammer",
+          "name": "重型雷霆锤",
+          "kind": "melee",
+          "attacks": 5,
+          "hit": 4,
+          "normal_dmg": 6,
+          "crit_dmg": 7,
+          "keywords": [
+            "震荡",
+            "晕眩"
+          ],
+          "rules": {
+            "shock": true,
+            "stun": true
+          }
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_bolt_pistol",
+        "dw_crusher_hammer"
+      ],
+      "abilities": [
+        {
+          "name": "残暴突袭",
+          "text": "主动近战时，重型雷霆锤获得残暴。执行冲锋后，锤在该次激活或反应结束前获得无休。"
+        },
+        {
+          "name": "勇猛好斗",
+          "text": "近战或反击时，3 点或以上的武器普通或暴击伤害降低 1 点，且不与戮敌坚盾叠加。"
+        }
+      ]
+    },
+    {
+      "id": "dw_disruptor",
+      "name": "干扰者",
+      "role": "专精",
+      "apl": 3,
+      "move_inches": 7,
+      "save": 3,
+      "wounds": 13,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "干扰者"
+      ],
+      "portrait": "res://assets/deathwatch/dw_disruptor.jpg",
+      "portrait_focus_x": 0.55,
+      "cards": [
+        "res://assets/deathwatch/dw_disruptor_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_disruptor_carbine",
+          "name": "神射手爆矢卡宾枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [
+            "致命 5+"
+          ],
+          "rules": {
+            "lethal": 5
+          }
+        },
+        {
+          "id": "dw_fists",
+          "name": "双拳",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {}
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_disruptor_carbine",
+        "dw_fists"
+      ],
+      "abilities": [
+        {
+          "name": "先进全相干扰器",
+          "text": "战略计划可选可见或 6 寸内的敌方特工，按 D6 与对方已激活人数限制其在交战阶段的激活，最后一名例外。"
+        },
+        {
+          "name": "鸟卜仪三角定位",
+          "text": "干扰者未受敌方控制且能看见主要射击目标时，可令先进鸟卜扫描变为 0CP。"
+        }
+      ]
+    },
+    {
+      "id": "dw_gunner",
+      "name": "炮手",
+      "role": "专精",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 15,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "炮手"
+      ],
+      "portrait": "res://assets/deathwatch/dw_gunner.jpg",
+      "portrait_focus_x": 0.46,
+      "cards": [
+        "res://assets/deathwatch/dw_gunner_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_bolt_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8\""
+          ],
+          "rules": {
+            "range": 8
+          }
+        },
+        {
+          "id": "dw_gunner_plasma_standard",
+          "name": "重型等离子焚化枪（标准）",
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "keywords": [
+            "穿刺 1"
+          ],
+          "rules": {
+            "piercing": 1
+          }
+        },
+        {
+          "id": "dw_gunner_plasma_overcharge",
+          "name": "重型等离子焚化枪（过载）",
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 5,
+          "crit_dmg": 6,
+          "keywords": [
+            "过热",
+            "致命 5+",
+            "穿刺 1"
+          ],
+          "rules": {
+            "hot": true,
+            "lethal": 5,
+            "piercing": 1
+          }
+        },
+        {
+          "id": "dw_fists",
+          "name": "双拳",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {}
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_bolt_pistol",
+        "dw_gunner_plasma_standard",
+        "dw_gunner_plasma_overcharge",
+        "dw_fists"
+      ],
+      "abilities": []
+    },
+    {
+      "id": "dw_headhunter",
+      "name": "夺首者",
+      "role": "专精",
+      "apl": 3,
+      "move_inches": 7,
+      "save": 3,
+      "wounds": 13,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "夺首者"
+      ],
+      "portrait": "res://assets/deathwatch/dw_headhunter.jpg",
+      "portrait_focus_x": 0.58,
+      "cards": [
+        "res://assets/deathwatch/dw_headhunter_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_special_pistol",
+          "name": "特种爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8\"",
+            "穿刺 1"
+          ],
+          "rules": {
+            "range": 8,
+            "piercing": 1
+          }
+        },
+        {
+          "id": "dw_headhunter_knife",
+          "name": "战斗匕首",
+          "kind": "melee",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [],
+          "rules": {}
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_special_pistol",
+        "dw_headhunter_knife"
+      ],
+      "abilities": [
+        {
+          "name": "重力伞和抓钩发射器",
+          "text": "攀爬的垂直距离视为 2 寸。跳落忽略垂直距离。"
+        },
+        {
+          "name": "隐秘夺首者",
+          "text": "允许隐匿冲锋。若近战目标在激活或反应开始时看不见夺首者，首次出击后可立即再出击一次。"
+        }
+      ]
+    },
+    {
+      "id": "dw_hordeslayer",
+      "name": "兽群屠戮者",
+      "role": "专精",
+      "apl": 3,
+      "move_inches": 5,
+      "save": 3,
+      "wounds": 18,
+      "base_mm": 40,
+      "base_radius_inches": 0.7874015748031497,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "重装型装甲",
+        "兽群屠戮者"
+      ],
+      "portrait": "res://assets/deathwatch/dw_hordeslayer.jpg",
+      "portrait_focus_x": 0.61,
+      "cards": [
+        "res://assets/deathwatch/dw_hordeslayer_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_bolt_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [
+            "范围 8\""
+          ],
+          "rules": {
+            "range": 8
+          }
+        },
+        {
+          "id": "dw_hordeslayer_flame",
+          "name": "地狱火重型爆矢枪（火焰）",
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": 2,
+          "normal_dmg": 3,
+          "crit_dmg": 3,
+          "keywords": [
+            "范围 8\"",
+            "集中",
+            "洪流 2\""
+          ],
+          "rules": {
+            "range": 8,
+            "saturate": true,
+            "torrent": 2
+          }
+        },
+        {
+          "id": "dw_hordeslayer_burst",
+          "name": "地狱火重型爆矢枪（爆矢点射）",
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "关键穿刺 1"
+          ],
+          "rules": {
+            "piercing_crits": 1
+          }
+        },
+        {
+          "id": "dw_hordeslayer_spray",
+          "name": "地狱火重型爆矢枪（爆矢扫射）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 5,
+          "keywords": [
+            "关键穿刺 1",
+            "洪流 1\""
+          ],
+          "rules": {
+            "piercing_crits": 1,
+            "torrent": 1
+          }
+        },
+        {
+          "id": "dw_fists",
+          "name": "双拳",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {}
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_bolt_pistol",
+        "dw_hordeslayer_flame",
+        "dw_hordeslayer_burst",
+        "dw_hordeslayer_spray",
+        "dw_fists"
+      ],
+      "abilities": []
+    },
+    {
+      "id": "dw_marksman",
+      "name": "神射手",
+      "role": "专精",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 15,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "死亡守望",
+        "帝国",
+        "阿斯塔特特修会",
+        "神射手"
+      ],
+      "portrait": "res://assets/deathwatch/dw_marksman.jpg",
+      "portrait_focus_x": 0.55,
+      "cards": [
+        "res://assets/deathwatch/dw_marksman_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "dw_marksman_mobile",
+          "name": "追猎者爆矢步枪（机动）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {}
+        },
+        {
+          "id": "dw_marksman_heavy",
+          "name": "追猎者爆矢步枪（重型）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 2,
+          "normal_dmg": 3,
+          "crit_dmg": 5,
+          "keywords": [
+            "重型（仅限冲刺）",
+            "致命 5+",
+            "关键穿刺 1"
+          ],
+          "rules": {
+            "heavy": true,
+            "heavy_dash_only": true,
+            "lethal": 5,
+            "piercing_crits": 1
+          }
+        },
+        {
+          "id": "dw_fists",
+          "name": "双拳",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "keywords": [],
+          "rules": {}
+        }
+      ],
+      "default_weapon_ids": [
+        "dw_marksman_mobile",
+        "dw_marksman_heavy",
+        "dw_fists"
+      ],
+      "abilities": [
+        {
+          "name": "机警神射手",
+          "text": "可在所有杀戮区戒备。近距离战斗下每转折点可在戒备射击后立即免费再次戒备一次，该转折点与反应互斥。"
+        }
+      ]
+    }
+  ],
+  "rule_entries": [
+    {
+      "id": "dw_rule_1",
+      "category": "阵营规则",
+      "title": "阿斯塔特老兵",
+      "body": "死亡守望可在一次激活内执行两次射击或两次近战。两次射击都使用指定武器，或任一次使用热熔炸弹时，第二次多花 1AP。可无视命令反应，并追加不同的免费 1AP 行动，同一次反应不能同时射击和近战。",
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_2",
+      "category": "阵营规则",
+      "title": "特制弹药",
+      "body": "每转折点一次，在射击选择武器时可加入爆炸 1 寸、毁灭 1、致命 5+、关键穿刺 1、集中或严重。洪流武器不能加爆炸，爆破型手雷和热熔炸弹不能选用特制弹药。",
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_3",
+      "category": "阵营装备",
+      "title": "指间武器",
+      "body": "每转折点一次，主动近战结束双方重投后、首次出击或格挡前，对对手造成 1 点伤害。",
+      "selectable": true,
+      "default_pick": false,
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_4",
+      "category": "阵营装备",
+      "title": "监察伺服机仆",
+      "body": "每转折点一次，降低一次任务行动的 AP 成本，并允许在敌人控制范围内执行。处于控制范围内时，完成任务后拼骰，对手获胜则装备失效。",
+      "selectable": true,
+      "default_pick": false,
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_5",
+      "category": "阵营装备",
+      "title": "圣图斯-V 型生物监测手环",
+      "body": "特工未处于敌方控制范围，可在每次激活的行动前或后择一：恢复 D3 耐伤、清除 APL 修正，或移除指定指示物。",
+      "selectable": true,
+      "default_pick": false,
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_6",
+      "category": "阵营装备",
+      "title": "弹药储备",
+      "body": "每场一次，在同一转折点让两次射击分别使用不同的特制弹药。",
+      "selectable": true,
+      "default_pick": false,
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_7",
+      "category": "战略计谋",
+      "title": "任务战术",
+      "body": "选择一种命令，对带有该命令的目标射击、近战或反击时获得平衡。",
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_8",
+      "category": "战略计谋",
+      "title": "漫长警戒",
+      "body": "完全位于己方领地的友军被射击时，可重掷一枚防御骰。",
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_9",
+      "category": "战略计谋",
+      "title": "戮敌坚盾",
+      "body": "完全位于敌方领地的友军，受到 4 点或以上普通武器伤害时少受 1 点。",
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_10",
+      "category": "战略计谋",
+      "title": "他们无所畏惧",
+      "body": "可忽略受创导致的属性变化。",
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_11",
+      "category": "交战计谋",
+      "title": "异形，决不饶恕",
+      "body": "攻击骰掷出后，按当前射击、近战或反击目标判断。带帝国关键词时禁用。目标带混沌且不带帝国时，选一种骰面，重掷该点数中任意未重掷的攻击骰。目标既无混沌也无帝国时，可任意选择未重掷的攻击骰。效果只用于该次攻击骰池。",
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_12",
+      "category": "交战计谋",
+      "title": "占卜仪追踪",
+      "body": "反应开始且行动执行前，可以更改特工的命令。",
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_13",
+      "category": "交战计谋",
+      "title": "先进鸟卜扫描",
+      "body": "射击时使用。至当前激活或反应结束，远程武器有集中，敌方目标不能被遮挡。",
+      "implemented": true
+    },
+    {
+      "id": "dw_rule_14",
+      "category": "交战计谋",
+      "title": "超人体格",
+      "body": "被射击时，将一枚普通防御成功作为关键成功保留。",
+      "implemented": true
+    }
+  ]
+}

@@ -1,0 +1,869 @@
+{
+  "team_id": "IMP-CI",
+  "name": "洁天使隐伏者",
+  "name_en": "Celestian Insidiant",
+  "subtitle": "帝国 · 修女会",
+  "archetypes": [
+    "搜索与摧毁",
+    "安全保护"
+  ],
+  "composition_hint": "1 名长执加 8 名特工。长执二选一，焰灭者至多 2 名，战士可重复，其余专精各限 1 名。",
+  "roster_size": 9,
+  "required_leaders": 1,
+  "leader_label": "长执",
+  "repeatable_label": "战士",
+  "roster_keyword_limit": {
+    "keyword": "焰灭者",
+    "label": "焰灭者",
+    "limit": 2,
+    "separate_roles": true
+  },
+  "canonical_roster": [
+    "ci_superior_crossbow",
+    "ci_reliquarius",
+    "ci_denuncia",
+    "ci_mortisanctus",
+    "ci_censor",
+    "ci_abjuror",
+    "ci_cremator",
+    "ci_warrior",
+    "ci_cremator"
+  ],
+  "operatives": [
+    {
+      "id": "ci_superior_crossbow",
+      "name": "长执 · 圣物审判弩",
+      "role": "领袖",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 10,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "洁天使隐伏者",
+        "帝国",
+        "修女会",
+        "队长",
+        "长执"
+      ],
+      "portrait": "res://assets/celestian_insidiant/superior.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/celestian_insidiant/superior.png",
+      "cards": [
+        "res://assets/celestian_insidiant/superior_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ci_relic_crossbow",
+          "name": "圣物审判弩",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 2,
+          "rules": {
+            "devastating": 2,
+            "lethal": 5,
+            "piercing_crits": 1,
+            "silent": true,
+            "anti_psyker": true
+          },
+          "keywords": [
+            "毁灭 2",
+            "致命 5+",
+            "关键穿刺 1",
+            "安静",
+            "反灵能者"
+          ]
+        },
+        {
+          "id": "ci_relic_bolt_pistol",
+          "name": "圣物爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 5,
+          "rules": {
+            "range": 8,
+            "lethal": 5
+          },
+          "keywords": [
+            "范围 8″",
+            "致命 5+"
+          ]
+        },
+        {
+          "id": "ci_null_maul",
+          "name": "虚无之槌",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 4,
+          "rules": {
+            "shock": true,
+            "anti_psyker": true
+          },
+          "keywords": [
+            "震荡",
+            "反灵能者"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ci_relic_crossbow",
+        "ci_relic_bolt_pistol",
+        "ci_null_maul"
+      ],
+      "abilities": [
+        {
+          "id": "ci_holy_exemplar",
+          "name": "圣洁榜样",
+          "text": "每转折点一次，圣勉状态下，可免费使用一次指定本特工的交战计谋，包括为其攻击骰或防御骰使用指挥重掷。"
+        },
+        {
+          "id": "ci_soul_mentor",
+          "name": "灵魂导师 · 1AP",
+          "text": "支援。选择一名 6″ 内且可见的己方洁天使隐伏者，使其获得圣勉。不能在敌方特工控制范围内执行。每转折点限一次。",
+          "ap": 1
+        }
+      ]
+    },
+    {
+      "id": "ci_superior_inferno",
+      "name": "长执 · 地狱火手枪",
+      "role": "领袖",
+      "apl": 3,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 10,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "洁天使隐伏者",
+        "帝国",
+        "修女会",
+        "队长",
+        "长执"
+      ],
+      "portrait": "res://assets/celestian_insidiant/superior.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/celestian_insidiant/superior.png",
+      "cards": [
+        "res://assets/celestian_insidiant/superior_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ci_inferno_pistol",
+          "name": "地狱火手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 2,
+          "rules": {
+            "range": 3,
+            "devastating": 3,
+            "piercing": 2
+          },
+          "keywords": [
+            "范围 3″",
+            "毁灭 3",
+            "穿刺 2"
+          ]
+        },
+        {
+          "id": "ci_null_maul",
+          "name": "虚无之槌",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 4,
+          "rules": {
+            "shock": true,
+            "anti_psyker": true
+          },
+          "keywords": [
+            "震荡",
+            "反灵能者"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ci_inferno_pistol",
+        "ci_null_maul"
+      ],
+      "abilities": [
+        {
+          "id": "ci_holy_exemplar",
+          "name": "圣洁榜样",
+          "text": "每转折点一次，圣勉状态下，可免费使用一次指定本特工的交战计谋，包括为其攻击骰或防御骰使用指挥重掷。"
+        },
+        {
+          "id": "ci_soul_mentor",
+          "name": "灵魂导师 · 1AP",
+          "text": "支援。选择一名 6″ 内且可见的己方洁天使隐伏者，使其获得圣勉。不能在敌方特工控制范围内执行。每转折点限一次。",
+          "ap": 1
+        }
+      ]
+    },
+    {
+      "id": "ci_reliquarius",
+      "name": "司圣者",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 9,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "洁天使隐伏者",
+        "帝国",
+        "修女会",
+        "司圣者"
+      ],
+      "portrait": "res://assets/celestian_insidiant/reliquarius.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/celestian_insidiant/reliquarius.png",
+      "cards": [
+        "res://assets/celestian_insidiant/reliquarius_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ci_bolt_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "range": 8
+          },
+          "keywords": [
+            "范围 8″"
+          ]
+        },
+        {
+          "id": "ci_crossbow",
+          "name": "审判弩",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 2,
+          "rules": {
+            "devastating": 1,
+            "piercing_crits": 1,
+            "silent": true,
+            "anti_psyker": true
+          },
+          "keywords": [
+            "毁灭 1",
+            "关键穿刺 1",
+            "安静",
+            "反灵能者"
+          ]
+        },
+        {
+          "id": "ci_stock",
+          "name": "枪托",
+          "kind": "melee",
+          "attacks": 3,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 3,
+          "rules": {},
+          "keywords": []
+        }
+      ],
+      "default_weapon_ids": [
+        "ci_bolt_pistol",
+        "ci_crossbow",
+        "ci_stock"
+      ],
+      "abilities": [
+        {
+          "id": "ci_icon",
+          "name": "虚无圣像持有者",
+          "text": "判断标识控制权时，若至少一名正在争夺标识的敌方特工位于本特工 3″ 内，敌方争夺方的 APL 总和视为降低 1。此效果可与 APL 修正叠加。"
+        },
+        {
+          "id": "ci_zealot",
+          "name": "热忱信徒",
+          "text": "本特工激活结束时，若处于圣勉且控制目标标识或己方任务标识，可使 6″ 内一名可见的己方洁天使隐伏者获得圣勉。"
+        }
+      ]
+    },
+    {
+      "id": "ci_denuncia",
+      "name": "揭谕者",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 9,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "洁天使隐伏者",
+        "帝国",
+        "修女会",
+        "揭谕者"
+      ],
+      "portrait": "res://assets/celestian_insidiant/denuncia.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/celestian_insidiant/denuncia.png",
+      "cards": [
+        "res://assets/celestian_insidiant/denuncia_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ci_voice",
+          "name": "谴罪之声",
+          "kind": "ranged",
+          "attacks": 5,
+          "hit": 3,
+          "normal_dmg": 1,
+          "crit_dmg": 1,
+          "rules": {
+            "range": 6,
+            "seek": true,
+            "stun": true
+          },
+          "keywords": [
+            "范围 6″",
+            "追踪",
+            "晕眩"
+          ]
+        },
+        {
+          "id": "ci_rod",
+          "name": "宣判之杖",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 3,
+          "rules": {
+            "shock": true
+          },
+          "keywords": [
+            "震荡"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ci_voice",
+        "ci_rod"
+      ],
+      "abilities": [
+        {
+          "id": "ci_purge",
+          "name": "谴罪祛秽",
+          "text": "本特工处于圣勉时，若怀疑与肃清所选敌方特工或标识可见，或距本特工不超过 6″，该计谋消耗 0CP。"
+        },
+        {
+          "id": "ci_recount_deeds",
+          "name": "传述她迹 · 1AP",
+          "text": "支援。移除一名 6″ 内且可见的己方洁天使隐伏者的圣勉，再为另一名 6″ 内且可见的己方洁天使隐伏者结算热忱、怒火或复苏之一。不能在敌方特工控制范围内执行。",
+          "ap": 1
+        }
+      ]
+    },
+    {
+      "id": "ci_mortisanctus",
+      "name": "圣殁者",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 9,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "洁天使隐伏者",
+        "帝国",
+        "修女会",
+        "圣殁者"
+      ],
+      "portrait": "res://assets/celestian_insidiant/mortisanctus.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/celestian_insidiant/mortisanctus.png",
+      "cards": [
+        "res://assets/celestian_insidiant/mortisanctus_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ci_broadsword",
+          "name": "受祝阔剑",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "rules": {
+            "lethal": 5,
+            "brutal": true
+          },
+          "keywords": [
+            "致命 5+",
+            "残暴"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ci_broadsword"
+      ],
+      "abilities": [
+        {
+          "id": "ci_ultimatum",
+          "name": "炽誓绝谕",
+          "text": "每场一次，作为战略计划选择 8″ 内一名敌方特工，由对手接受或拒绝绝谕。非玩家特工掷 D6，4+ 接受。若接受，本特工对其近战或反击时阔剑攻击次数加 1，首次在近战或反击中使其残废后，本场阔剑攻击次数加 1（最多 5）。若拒绝，该敌方对洁天使隐伏者近战或反击时武器攻击次数减 1。"
+        },
+        {
+          "id": "ci_parry",
+          "name": "横刀招架",
+          "text": "近战或反击时，可在常规顺序之前先用一枚成功格挡。"
+        }
+      ]
+    },
+    {
+      "id": "ci_censor",
+      "name": "肃戒者",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 9,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "洁天使隐伏者",
+        "帝国",
+        "修女会",
+        "肃戒者"
+      ],
+      "portrait": "res://assets/celestian_insidiant/censor.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/celestian_insidiant/censor.png",
+      "cards": [
+        "res://assets/celestian_insidiant/censor_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ci_staff_admonition",
+          "name": "告诫之杖",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 4,
+          "normal_dmg": 5,
+          "crit_dmg": 5,
+          "rules": {
+            "brutal": true,
+            "shock": true,
+            "anti_psyker": true
+          },
+          "keywords": [
+            "残暴",
+            "震荡",
+            "反灵能者"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ci_staff_admonition"
+      ],
+      "abilities": [
+        {
+          "id": "ci_staff",
+          "name": "手执告诫之杖",
+          "text": "判断标识控制权时，本特工的 APL 视为增加 1。此效果可与 APL 修正叠加。"
+        },
+        {
+          "id": "ci_null_field",
+          "name": "虚无力场",
+          "text": "开战时虚无范围为 1″。范围内的敌方特工移动减少 2″，武器命中变差 1 点。命中减益与受创不叠加。"
+        },
+        {
+          "id": "ci_null_rite",
+          "name": "虚无仪式 · 1AP",
+          "text": "将本特工的虚无范围扩大 1″，最大为 5″。不能在敌方特工控制范围内执行。每转折点限一次。",
+          "ap": 1
+        }
+      ]
+    },
+    {
+      "id": "ci_abjuror",
+      "name": "弃绝者",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 2,
+      "wounds": 11,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "洁天使隐伏者",
+        "帝国",
+        "修女会",
+        "弃绝者"
+      ],
+      "portrait": "res://assets/celestian_insidiant/abjuror.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/celestian_insidiant/abjuror.png",
+      "cards": [
+        "res://assets/celestian_insidiant/abjuror_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ci_shield_defensive",
+          "name": "受祝利剑和庇圣护盾（防御）",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "rules": {
+            "shield": true
+          },
+          "keywords": [
+            "护盾"
+          ]
+        },
+        {
+          "id": "ci_shield_offensive",
+          "name": "受祝利剑和庇圣护盾（进攻）",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 6,
+          "rules": {
+            "lethal": 5
+          },
+          "keywords": [
+            "致命 5+"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ci_shield_defensive",
+        "ci_shield_offensive"
+      ],
+      "abilities": [
+        {
+          "id": "ci_guardian",
+          "name": "守圣者",
+          "text": "每转折点一次，2″ 内一名可见的己方洁天使隐伏者成为射击或近战目标时，可代替其成为目标。近战中视为处于攻击者控制范围内，射击中沿用原目标的掩护和遮挡。爆炸或洪流武器的射击不可触发。"
+        }
+      ]
+    },
+    {
+      "id": "ci_cremator",
+      "name": "焰灭者",
+      "role": "专精",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 9,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "洁天使隐伏者",
+        "帝国",
+        "修女会",
+        "焰灭者"
+      ],
+      "portrait": "res://assets/celestian_insidiant/cremator.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/celestian_insidiant/cremator.png",
+      "cards": [
+        "res://assets/celestian_insidiant/cremator_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ci_hand_flamer_standard",
+          "name": "喷火手枪（标准）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 2,
+          "normal_dmg": 3,
+          "crit_dmg": 3,
+          "rules": {
+            "range": 6,
+            "saturate": true,
+            "torrent": 1
+          },
+          "keywords": [
+            "范围 6″",
+            "集中",
+            "洪流 1″"
+          ]
+        },
+        {
+          "id": "ci_hand_flamer_surge",
+          "name": "喷火手枪（喷涌）",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 2,
+          "normal_dmg": 3,
+          "crit_dmg": 3,
+          "rules": {
+            "range": 4,
+            "saturate": true,
+            "seek_light": true,
+            "torrent": 0
+          },
+          "keywords": [
+            "范围 4″",
+            "集中",
+            "追踪轻型",
+            "洪流 0″"
+          ]
+        },
+        {
+          "id": "ci_null_maul",
+          "name": "虚无之槌",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 4,
+          "rules": {
+            "shock": true,
+            "anti_psyker": true
+          },
+          "keywords": [
+            "震荡",
+            "反灵能者"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ci_hand_flamer_standard",
+        "ci_hand_flamer_surge",
+        "ci_null_maul"
+      ],
+      "abilities": [
+        {
+          "id": "ci_fervent_embers",
+          "name": "圣勉烬火",
+          "text": "每转折点一次，用喷火手枪伤害一名未因此残废的敌方特工后，可使 6″ 内一名己方洁天使隐伏者获得圣勉。"
+        }
+      ],
+      "roster_repeatable": true
+    },
+    {
+      "id": "ci_warrior",
+      "name": "战士",
+      "role": "战士",
+      "apl": 2,
+      "move_inches": 6,
+      "save": 3,
+      "wounds": 9,
+      "base_mm": 32,
+      "base_radius_inches": 0.6299212598425197,
+      "keywords": [
+        "洁天使隐伏者",
+        "帝国",
+        "修女会",
+        "战士"
+      ],
+      "portrait": "res://assets/celestian_insidiant/warrior.png",
+      "portrait_focus_x": 0.5,
+      "standee": "res://assets/celestian_insidiant/warrior.png",
+      "cards": [
+        "res://assets/celestian_insidiant/warrior_card.png"
+      ],
+      "weapons": [
+        {
+          "id": "ci_bolt_pistol",
+          "name": "爆矢手枪",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 3,
+          "crit_dmg": 4,
+          "rules": {
+            "range": 8
+          },
+          "keywords": [
+            "范围 8″"
+          ]
+        },
+        {
+          "id": "ci_crossbow",
+          "name": "审判弩",
+          "kind": "ranged",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 2,
+          "crit_dmg": 2,
+          "rules": {
+            "devastating": 1,
+            "piercing_crits": 1,
+            "silent": true,
+            "anti_psyker": true
+          },
+          "keywords": [
+            "毁灭 1",
+            "关键穿刺 1",
+            "安静",
+            "反灵能者"
+          ]
+        },
+        {
+          "id": "ci_null_maul",
+          "name": "虚无之槌",
+          "kind": "melee",
+          "attacks": 4,
+          "hit": 3,
+          "normal_dmg": 4,
+          "crit_dmg": 4,
+          "rules": {
+            "shock": true,
+            "anti_psyker": true
+          },
+          "keywords": [
+            "震荡",
+            "反灵能者"
+          ]
+        }
+      ],
+      "default_weapon_ids": [
+        "ci_bolt_pistol",
+        "ci_crossbow",
+        "ci_null_maul"
+      ],
+      "abilities": [
+        {
+          "id": "ci_fervent_strike",
+          "name": "圣勉打击",
+          "text": "圣勉状态下，数据卡武器的关键伤害加 1。"
+        }
+      ],
+      "roster_repeatable": true
+    }
+  ],
+  "rule_entries": [
+    {
+      "id": "ci_inspiration",
+      "category": "阵营规则",
+      "title": "圣勉",
+      "body": "在冲锋移动前，或使耐伤属性至少为 6 的敌方特工残废时，本特工获得圣勉。圣勉使其数据卡上的武器获得严重。没有保留关键成功时，可以将一枚普通成功升级为关键成功。这可触发毁灭和关键穿刺，无法触发重击和撕裂。",
+      "implemented": true
+    },
+    {
+      "id": "ci_martyrdom",
+      "category": "阵营规则",
+      "title": "殉道",
+      "body": "圣勉特工残废、移出杀戮区前，可选择另一名对其可见或距其 6″ 内的未残废己方洁天使隐伏者，结算一项祷祝。\n热忱：本场 APL 加 1，长执不可选择。\n怒火：本场数据卡武器获得无休。\n复苏：恢复最多 D3+2 点已失去的耐伤。\n疾步：立即免费冲刺或冲锋，冲锋至多移动 3″，结束时须比起点更靠近残废特工。",
+      "implemented": true
+    },
+    {
+      "id": "ci_witch_hunter",
+      "category": "阵营规则",
+      "title": "猎巫武器",
+      "body": "灵能远程武器无法伤害本队。本队无法被灵能行动选为目标，且始终视为在其作用距离之外。距任一己方洁天使隐伏者 3″ 内的特工无法执行灵能行动、使用灵能额外规则或使用灵能远程武器。其灵能近战武器失去全部武器规则，普通与关键伤害分别至多为 3 和 4。反灵能者武器对具有灵能者关键词的目标获得致命 5+。",
+      "implemented": true
+    },
+    {
+      "id": "ci_psy_shock",
+      "category": "阵营装备",
+      "title": "灭灵手雷",
+      "body": "获得两枚震荡手雷。功能型手雷装备只能另选烟雾手雷。己方洁天使隐伏者用震荡手雷造成的震荡测试在 3+ 时额外造成结果一半（向上取整）的伤害。若首要目标有灵能者关键词，对该目标造成等于结果的伤害。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "ci_dirge",
+      "category": "阵营装备",
+      "title": "殉道悼歌",
+      "body": "每场一次，圣勉特工残废时，执行殉道可选择任一合格己方特工，无视可见性与 6″ 距离限制。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "ci_relic",
+      "category": "阵营装备",
+      "title": "圣徒遗物",
+      "body": "攻击骰将对己方洁天使隐伏者造成伤害时可掷一枚 D6。特工圣勉时改掷两枚。任一结果为 6 时忽略该攻击骰的伤害。每项行动最多忽略一枚，每场最多忽略两枚。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "ci_flagellator",
+      "category": "阵营装备",
+      "title": "自动苦行鞭",
+      "body": "己方洁天使隐伏者激活时可掷一枚 D6，对自身造成结果一半（向上取整）的伤害。结果为 4+ 时获得圣勉。每转折点最多一名己方特工以此方式获得圣勉。",
+      "implemented": true,
+      "selectable": true,
+      "default_pick": false
+    },
+    {
+      "id": "ci_suspicion",
+      "category": "战略计谋",
+      "title": "怀疑与肃清",
+      "body": "选择一名敌方特工或一枚标识。若选特工，对其及距其 2″ 内且可见的每名其他敌方特工放置怀疑指示物。若选标识，对争夺该标识的每名敌方特工放置怀疑指示物。至本转折点结束，己方洁天使隐伏者对这些特工射击或近战时获得重击。",
+      "implemented": true
+    },
+    {
+      "id": "ci_wrath",
+      "category": "战略计谋",
+      "title": "毅然怒火",
+      "body": "敌方射击执行交战命令的己方洁天使隐伏者时，可重掷一枚己方防御骰。",
+      "implemented": true
+    },
+    {
+      "id": "ci_resilience",
+      "category": "战略计谋",
+      "title": "神圣韧性",
+      "body": "处于圣勉的己方洁天使隐伏者近战或反击时，来自敌方武器伤害属性且为 4 点或以上的普通或关键伤害减少 1。",
+      "implemented": true
+    },
+    {
+      "id": "ci_sacrifice",
+      "category": "战略计谋",
+      "title": "苦难与牺牲",
+      "body": "受伤的己方洁天使隐伏者射击、近战或反击时，其武器获得平衡。",
+      "implemented": true
+    },
+    {
+      "id": "ci_martyrs_glory",
+      "category": "交战计谋",
+      "title": "殉道荣光",
+      "body": "己方洁天使隐伏者在近战或反击时残废，可在移出前用一枚未结算的成功出击。若此使敌方特工残废，本特工在移出前获得圣勉，并可结算殉道。",
+      "implemented": true
+    },
+    {
+      "id": "ci_faith_and_fury",
+      "category": "交战计谋",
+      "title": "信仰与怒火",
+      "body": "己方洁天使隐伏者主动近战用关键成功出击后，对 2″ 内且可见的所有其他敌方特工各造成 D3 点伤害，顺序自选且独立掷骰。",
+      "implemented": true
+    },
+    {
+      "id": "ci_pursuit",
+      "category": "交战计谋",
+      "title": "穷追不舍",
+      "body": "己方洁天使隐伏者激活中、任一行动前后可用。至激活结束可忽略移动属性修正，若处于圣勉则移动加 1″。因冲锋获得圣勉时，可在移动之前使用。",
+      "implemented": true
+    },
+    {
+      "id": "ci_hatred",
+      "category": "交战计谋",
+      "title": "炽热憎恨",
+      "body": "己方洁天使隐伏者对无帝国关键词的敌方特工射击、近战或反击并掷完攻击骰后，可在该流程获得无休。若目标具有混沌或灵能者关键词，则改为毫不留情。",
+      "implemented": true
+    }
+  ],
+  "splash": "res://assets/celestian_insidiant/team.png"
+}
